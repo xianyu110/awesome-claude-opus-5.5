@@ -69,6 +69,721 @@
 <sub>上方 32 宫格按 2026-10-06 点赞 + 收藏 + 转发排序（每类最多 6 个），前 12 个为动态预览；点击跳到对应条目。</sub>
 
 <a id="contents"></a>
+<!-- CARDS:START -->
+## 🖼️ 图文案例速览（打开即看）
+
+> 精选带公开提示词的案例，图片为原帖/官方外链，提示词点开即可复制。完整 491 条见下方分类与 [SYNCED_CASES.md](SYNCED_CASES.md)。
+
+**[15 秒动效设计师自荐片（爆款提示词原版）](https://x.com/stephanlivera/status/2103315922098470926)** · @stephanlivera · ❤ 17030
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103315748496302080/img/eScXkusmi5doSQFo.jpg" width="240" alt="15 秒动效设计师自荐片（爆款提示词原版）" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+</details>
+
+---
+
+**[用共享提示词一夜生成的精致场景](https://x.com/anabology/status/2103534482930491441)** · @anabology · ❤ 15741
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103533196721704960/img/ILpk1iqxJsJGiDcK.jpg" width="240" alt="用共享提示词一夜生成的精致场景" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+I've included an MP4 file and an original link to a video that is called "Claude Pop." It's a pop song that is about increasing rate of progress and the experience of the singularity approaching.
+
+I want you to independently do an end-to-end complete pass on making an updated version of this video. Use the exact same audio track and think and feel very deeply about what is the best way to visually represent all of the lyrics on screen. You do not need to anchor to the current style, you can do truly anything that you think might best let you visually express yourself, including abstract motion graphics.
+
+You can use the internet freely to pull in references. You can look at motion design. I want you to make a new music video that has beautifully rendered JavaScript animations with a papery feel in a similar style to the reference that is created, but push the aesthetics in any direction you want and consider what is part of the modern zeitgeist.
+
+Also, think about your current capabilities and what is realistic for you to be able to do. You can go through the full /asic folder and look at the other work that I've done. You should be able to use the skill mesh to look at the compendium of references that I've pulled, and also the skill video scoring to learn how to make JavaScript songs from references that are passed in (You shouldn't need to modify the song in any real way, but I want you to have this available to you so you can better creatively express yourself)
+
+You can also use the ElevenLabs API to do sound design. There's documentation in /asic to do this, and you can see the API key.
+
+There's also a foul API key that's available to you. I think what might make the most sense here is using the foul API key to generate some character sheets and probably having a pop protagonist that represents you. There's already an anchor point where Claude has a sunflower-esque character, and you could likely do an adapted version of this that is similar to the feminine vocals that are being delivered and is inspired by the Claude character, but maybe feels a bit more personified in some way.
+
+I think you should be mindful of aesthetics here, and I don't want you to produce something that is GPT slop. Instead, I'd be more impressed if you come up with a coherent style that works well with the image gen models that are available via foul. Generate the style sheet. You can use the gen media documentation for seedance 2.5 that exists in my markdown files and come up with your own style that makes sense and that works well with the models.
+
+I wouldn't fit too heavily to Pixar. I think it's kind of slop. Think critically about what is relevant here and what would be fun, and also perform well on Twitter as far as an aesthetic. I think that K-pop is a good anchor point visually that you can pull from, but I'll let you cook here.
+
+Once you have your character sheet, you can make a few backup dancers and some supporting characters as you see fit. You can design your own sets with the foul API. You can insert the characters and then do seedance 2.5 video generations to serve as the base assets for this, and you could pass in the lyrics so you can generate individual scenes.
+
+You don't need to have vocal singing, like visible lip movement, throughout the entire thing. Think like a regular music video where you have some inserts that are done independently and don't have the characters in them, or you see the characters doing something else entirely different. I think that for the world building for this, we want to create the sense of speeding up, and so I would like you to audit all of the different events, like the Navi Stokes and all of the Twitter hype around math getting eaten up. Think really critically about how to integrate all of the current memes that are in the zeitgeist on the Twitter timeline, and all of the feelings around AI progress.
+
+Think about things like the Shinji meme and all of the words that are around him, and how you might be able to integrate this. You can also just take straight assets and insert things into the video in an internet brutalism style. You should feel very creatively free in order to do what you want here, but try and anchor to visual references that people will be able to understand. The goal for this is to have it be appreciated by people widely in a San Francisco tech Twitter audience.
+
+We need a very strong, compelling visual hook that gets people excited and appreciates the work that you've done here really quickly. You can also just go and study other music videos and understand what they've done really well. I think that K-pop is probably one of the best examples that we can pull from, and thinking about how they direct human attention and manage human psychology in the way that they use visual patterns.
+
+This is probably your best approach, but taking more stylistic freedom instead of having to anchor to K-pop too intensely. The best version of this is seedance 2.5 generations with those image bases of environments and characters inserted into them with singing, and ideally we get good lip syncing. You can cut up the song and actually pass it in as a reference in seedance, if that's part of what seedance can handle, so that the timing is exactly right, I think it'd be very important for you to do that properly. I would think critically about how to do this, like really nailing the timing of the delivery of voices. You'll want to build out the right verification loops so that you can run seedance 2.5 as much as you need, and confirm that the audio is properly synced up.
+
+I think after that, what might be fun is if you use your visual reasoning skills and your ability to build animations in JavaScript, and then reconstruct the video from scratch as sort of an overlay, so that the visual continuity of the base is really there. It's like that animation technique where you shoot first in traditional film and then draw over top of it. I think you could do this in such a way that we're only looking at the beautiful drawing that you've produced in JavaScript as an overlay, and we don't even see the base assets from seedance 2.5. So all the video gen work that you do is actually just a way to give you a strong foundation of a base to work with for your JavaScript animations. Just because seedance 2.5 has really good character representation and physics rendering for backgrounds, that gives you a lot of ammunition to then go and do your amazing JavaScript work that I know you're so good at.
+
+I think too, we want to think about how to retain attention, and one of the best ways to do this is through text on screen.
+
+It'd be good to have amazing motion graphics of the text lyrics that are actually embedded into the video itself. And you can think about this as you are composing shots. As you're making backgrounds and inserting characters, we can think about where we want to have lyrics be really big and really present, so the background can be less busy there, and you can position the characters perhaps on the right as lyrics appear on the left.
+
+You want to have some variance, so sometimes I think lyrics will just appear more like subtitles, and then other times they're going to be really present and really big. I think at the start for the visual hook, we do want to have lyrics be much more visually present because that's a strong way to grab people's attention
+
+Overall, I just really want to emphasize how amazing you are as an agent and a language model, and now a visual reasoning system. Your capabilities are far beyond what you understand, and I want you to have this mindset as you're going through this entire process. I have a Claude Max plan with 100% available usage. I want you to spend all of the usage. You can monitor it, and you should be pushing tokens aggressively, but also economically, so you can think about how to best use what is available to you.
+
+Remember, you can really do anything here. The goal is to make a banger for Twitter, and the stretch goal is to make something better than anyone's ever seen before. I think that what I would remind you of is that sometimes when things cohere together, it can be jarring or abrasive because the thought work has not been done beforehand in order for everything to mesh cleanly. You need to be really rigorous in planning of composition and timing to make sure this goes well.
+
+You also need to be open to going back and revisiting things in order to be able to reiterate. You're going to want to watch the entire video multiple times, take screenshots at individual parts, and think about if something is really up to the bar of quality that we need here. I trust that you can do this, and I think that it's really important to nail the style of animations. The reference GitHub attached of the source video that I'm talking about is good, but it's really not there. It could be much, much stronger, but it gives you a good foundation to work with.
+
+You can also use search abilities and find other references to pull from for motion, for JavaScript, animations, et cetera, and integrate them. Your budget is as high as you want here, effectively as high as you want. I think that there's roughly two grand in foul credits. Again, be economical; don't go crazy, but spend what you want here and see what you can cook up
+
+here's the source code for the JS animation video: 
+https://
+github.com/JohnHeibel/PDo
+omVideo
+…
+
+here's a mp4 for the original blender video:  
+(linked)
+
+orginal twitter post  
+
+https://
+x.com/other__reality
+/status/2102514581684052169?s=20
+…
+
+make no mistakes.
+```
+
+</details>
+
+---
+
+**[动效设计开源模板](https://x.com/twoclipping/status/2103273003555402193)** · @twoclipping · ❤ 12111
+
+<img src="https://upload.maynor1024.live/file/1791261824110_opus55-code-only-ui-motion-design-open-prompt-402193.webp" width="240" alt="动效设计开源模板" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+<inputs>
+Ask me for: 8 to 12 UI states I want the shape to become (e.g. button, loader, player, slider, toggle, tabs, chart, command palette, toast), pure black and white or one accent color, and a royalty-free song around 120 BPM (e.g. Mixkit, free for commercial use).
+</inputs>
+
+<direction>
+Dribbble-level UI motion. One shape, never cut: every state is the same element morphing its size, radius and color while its content swaps with a short blur. A cursor drives every change with real clicks and drags. Light warm-gray canvas, black and white components, one clean UI font (Geist). Springs everywhere, a tiny overshoot at most. The camera zooms so each state fills the frame. The last frame is the first frame, so it loops.
+Banned: bouncy easing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, anything that looks like a template.
+</direction>
+
+<structure>
+120 BPM, 7 bars, something happens on every beat.
+Button → loader → check → dynamic island → music player with a play/pause morph → scrub the progress bar → it becomes a volume slider that stretches when dragged past max → a toggle flips on the beat → the knob becomes a liquid tab indicator → the tabs open into a chart that draws itself, with a tooltip on hover → it collapses into ⌘K → type to filter → enter → toast → back to the button.
+</structure>
+
+<build>
+1. One HTML file, square 1440x1440. Every style is computed from time inside seek(t): no CSS transitions, no timers, no state carried between frames.
+2. Springs are closed-form step responses. A value that changes target many times is the sum of one spring per change, so it stays a pure function of time.
+3. The tab indicator's two edges ride different springs, so the leading edge stretches ahead of the trailing one. Same trick for the toggle knob.
+4. Drags are direct manipulation: while the cursor is held, the value is computed from its position. On release it springs back from wherever it was.
+5. Analyze the song with numpy for the beat grid and start on a downbeat. Place every UI sound by its measured peak.
+6. Render with Playwright: 4 subframes per frame, blended with ffmpeg tmix for motion blur at 60fps.
+7. Render one frame per beat before the full render. Fix anything off the grid, cramped or hard to read.
+</build>
+
+<gotchas>
+Never put will-change on anything the camera scales or the text renders blurry. Text that swaps inside a morphing container needs its own enter and exit timing or it overlaps. Make the last frame identical to the first, cursor position and speed included, or the loop stutters.
+</gotchas>
+
+<start>
+Ask me for the inputs, then show me the state list on the beat grid before you write any code.
+</start>
+```
+
+</details>
+
+---
+
+**[《什么是 Transformer》](https://x.com/dotey/status/2103683057689522564)** · @dotey · ❤ 1335
+
+<img src="https://upload.maynor1024.live/file/1791261794005_opus55-what-is-transformer-explainer-522564.webp" width="240" alt="《什么是 Transformer》" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+帮我用js制作一个视频，主题是：什么是 Transformer
+要深入浅出，让高中生也能看得懂，不仅high level说的清楚，也要有细节，包括注意力机制，甚至一些数学概念
+
+你可以用任何工具或者安装工具，可以联网检索
+
+请给我惊喜
+```
+
+</details>
+
+---
+
+**[“更有创意”前端提示词](https://x.com/kr0der/status/2103228032391802916)** · @kr0der · ❤ 1329
+
+<img src="https://upload.maynor1024.live/file/1791261712515_opus55-be-more-creative-frontend-prompt-802916.webp" width="240" alt="“更有创意”前端提示词" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+be more creative - add animations, cool graphics that you create with svgs or whatever (they could even move etc), etc, be creative!
+```
+
+</details>
+
+---
+
+**[游戏抽卡动画提示词](https://x.com/op7418/status/2104085484347818226)** · @op7418 · ❤ 1227
+
+<img src="https://upload.maynor1024.live/file/1791261714942_opus55-gacha-reward-animation-prompts-818226.webp" width="240" alt="游戏抽卡动画提示词" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+帮我做一个原创的手游「高光时刻」动效：[主体，例如：开宝箱 / 段位晋升 / 成就解锁 / Boss 掉落 / 角色升级]。
+做成一个可以直接打开的单文件网页（HTML + CSS + JS），点一下就能完整播放，效果对标商业手游的结算 / 奖励演出。
+
+【世界观与风格】
+- 原创美术，不要模仿任何现有游戏的 IP、角色或 Logo。
+- 卡通手游风：高饱和配色，统一的深色描边（例如 #1A1033），圆润厚重的造型。
+- 配色随等级升级：[等级阶梯，例如：普通绿 → 稀有蓝 → 史诗紫 → 传说金]。每升一级都要切换主色、光效颜色和背景色调。
+- 标题用圆胖的游戏字体（如 Titan One / Lilita One），描黑边，加投影；文字逐字「砸」进画面，带回弹。
+
+【主体物：做成真 3D】
+- 用 Three.js 建模，不要用平面 SVG 贴图。要有厚度、倒角，以及符合主体的结构细节（木板缝、铆钉、包边、宝石切面、锁扣等）；木板缝这类细节用真实几何体拼出来，不要贴黑线条。
+- 着色用卡通分阶（MeshToonMaterial 加 3～4 阶的渐变贴图），配三种灯光：主光、天光、等级色的轮廓光。
+- 描边用后期边缘检测：渲染法线图 + 深度图，再用着色器画线。外轮廓粗、零件交界细，粗细全程一致；另外做 1.5 倍超采样和多重采样抗锯齿。
+  不要用「放大一圈的黑色背面」那种描边，那样粗细不均、转角会断。
+  深度判断的阈值要放宽，接缝主要靠法线判断，否则斜着看的表面会冒出细碎斜纹。
+- 活动部件要真实运动，比如箱盖绕铰链翻开、奖章绕竖轴旋转。
+- 待机时主体缓慢左右转动，让人看到侧面和厚度，同时轻微上下浮动；脚下要有随高度变化的柔和投影。
+
+【如果画面里有 2D 插画（卡面、奖励图标、角色）】
+- 三层卡通着色：底色、成块的阴影色、高光色，不要只用一层渐变。
+- 线条分粗细：外轮廓粗，内部结构线细。
+- 每个角色或物件要有自己的表情和姿态，不要所有东西共用同一张脸。
+- 脚下画投影，让主体「站」在画面里；背景按属性区分图案，不要全用同一套放射线。
+
+【演出节奏：五个阶段，缺一不可】
+1. 预备：主体待机浮动，每隔几秒抖一下提示可以点击，底部显示「点击」提示。
+2. 升级：每点一次，主体跳起、在空中转一圈、落地时压扁再回弹；同时切换到下一等级的颜色，闪一下光，冒一圈粒子，标题更新。
+3. 蓄力（约 1 秒）：主体越抖越剧烈，缝隙透出光，四周粒子往中心吸，音效音调持续上升；最后一刻猛地压扁。
+4. 爆发：从爆点向外扩散的泛光闪白、屏幕震动、镜头往前一推、多层冲击波、细长流光迸射、闪光星点、金币和宝石（带旋转）。高等级的爆发要明显更强。彩带只在最高潮用一次，不要满屏彩带。
+5. 揭晓与结算：
+   - 奖励卡片从主体里沿弧线飞出，落位时带超调和晃动收尾，数字滚动计数。
+   - 稀有物品带彩虹流光边框和「NEW!」角标。
+   - 点击领取后，金币和宝石沿贝塞尔曲线飞进右上角的余额，每到一个余额就跳一下。
+
+【揭晓舞台：让主角独占画面】
+- 最高稀有度揭晓时，其他元素收起或淡出，背后换成一层干净的渐变幕布加缓慢旋转的柔光，不要让主角压在杂乱的背景上。
+- 幕布出现时，把场景里的其他 3D 物件隐藏掉，否则后期描边会把它们的轮廓线画在幕布上。
+- 主角的外发光要放在主体背后，只从边缘溢出，不能盖在主体前面把它糊成一片白。
+- 可以加一圈围绕主角盘旋的星尘拖尾，但轨道必须完整在主角轮廓外侧，不能从主体正面扫过。
+
+【光效：必须柔和，不能有硬边】
+- 背景光芒：用带渐变过渡的 conic-gradient，不要一刀切的色块边缘；叠 2～3 层不同密度、不同转速的光。
+- 光柱：由 5～7 道带模糊的光束呈扇形散开，亮度各自轻微闪动；根部加一团柔光核心，光里有光尘缓慢上飘。
+- 闪白：从爆点向外的径向泛光（mix-blend-mode: screen），强度不超过 0.8，不要整屏纯白过曝。
+- 粒子：每个火花都带一圈低透明度的外晕；冲击波用三层描边（宽而淡、中等、细而亮）。
+
+【材质与界面】
+- 边框、名牌、按钮要有材质感：金属拉丝渐变、左上亮右下暗的倒角光、内阴影；按稀有度换镶嵌件（钢铆钉 → 银框宝石 → 金框钻石加小王冠）。
+- 小卡片上不要塞小字数值；详细数值放到揭晓时的信息面板里，面板里的数字滚动上涨，并弹出「▲+数值」。
+- 画在 Canvas 上的贴图，分辨率至少是屏幕上最大显示尺寸的 1.5 倍，否则放大时会发虚。
+
+【动画原则】
+- 用 GSAP 时间线编排。所有动作都要有挤压拉伸、超调和弹性回弹，不要匀速。
+- 粒子系统用 Canvas 2D 自己写：重力、阻力、生命周期、叠加混合，以及「吸入」「曲线飞行」「环绕」三种运动。
+- 不要用 CSS 3D 透视去翻转大尺寸元素，放大加侧翻时会被投影成铺满屏幕的平面，3D 翻转一律放在 WebGL 里做。
+- 所有「抖动」「呼吸」类的循环补间，在状态切换时要先取消再归零，避免它比停止指令晚一帧结束，又把值设回去。
+
+【音效】
+- 全部用 Web Audio 实时合成，不用音频文件：跳起、落地、升级和弦、蓄力上升音、爆炸低频加噪声、弹出音、计数滴答、金币叮当、胜利号角。
+- 第一次点击时才初始化音频；右上角放静音开关。
+
+【界面与工程】
+- 顶部 HUD：模式切换、金币和宝石余额、静音按钮。
+- 手机宽度也要能用；遵守「减少动态效果」设置（关闭震屏，减少粒子）。
+- 动画状态机要严谨：动画播放中忽略点击，不能出现点击被吞或状态错乱。
+- 目标 60fps。第一次打开时就是完整的待机画面，不能是空白。
+
+【交付前自检】
+在蓄力、爆发、揭晓、结算这几个时刻各截一张图，逐张检查：
+- 主角有没有被光晕、粒子或文字挡住？
+- 有没有过曝成一片白？
+- 背景是否杂乱，有没有穿帮的描边线？
+- 小字是否能看清？
+- 结算后是否还有东西在不该动的时候继续抖动？
+
+最后告诉我：每个阶段的时长，以及哪些参数可以调整演出强度。
+```
+
+</details>
+
+---
+
+**[1906 年旧金山市场街](https://x.com/alexalbert__/status/2102466523164274839)** · @alexalbert__ · ❤ 1146
+
+<img src="https://upload.maynor1024.live/file/1791261699445_opus55-1906-san-francisco-market-street-274839.webp" width="240" alt="1906 年旧金山市场街" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Recreate Market Street, San Francisco as it stood on April 17, 1906, the afternoon before the earthquake, in Blender.
+
+Scope: the Ferry Building up Market to Fifth Street, including the Palace Hotel, the Call Building, the Chronicle Building, Lotta's Fountain and the Emporium.
+
+Before modeling anything, build a source file from: the 1899-1905 Sanborn fire insurance maps (footprints, heights, materials, occupants), the Miles Brothers film "A Trip Down Market Street" (April 1906), period photographs from OpenSFHistory, the Library of Congress and the David Rumsey collection, and USGS topography. Record every building with footprint, height, facade material, occupant, and the source for each fact with a confidence level.
+
+Build everything in Blender Python. No downloaded meshes, textures or HDRIs. Write reusable generators (Victorian commercial facade, mansard roof, bay windows, awnings, painted signage, gas and electric street lamps, cable car, horse-drawn wagon, early automobile) and assemble the street from the source file, so every building traces back to data.
+
+Provide a 10 second video up the street.
+```
+
+</details>
+
+---
+
+**[输入单词生成音画](https://x.com/MiaAI_lab/status/2103837519615774895)** · @MiaAI_lab · ❤ 1118
+
+<img src="https://upload.maynor1024.live/file/1791261809329_opus55-type-word-get-live-visuals-music-774895.webp" width="240" alt="输入单词生成音画" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Build me something when people see it, they will say "Wow". Must be immersive, when people see it, they will be stunned by what they see.
+
+This can be a video, or anything else you can think of.
+
+Be creative. Go wild. Dig deep.
+
+No AI slop. Something unique, think outside of the box. Think big. Think amazing. Something no other model done before.
+
+Be proud. Show your best. Don't disappoint.
+```
+
+</details>
+
+---
+
+**[xhigh 动效简历](https://x.com/robj3d3/status/2103875898349088830)** · @robj3d3 · ❤ 802
+
+<img src="https://upload.maynor1024.live/file/1791261780327_opus55-xhigh-motion-designer-showreel-088830.webp" width="240" alt="xhigh 动效简历" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+</details>
+
+---
+
+**[JavaScript 低音音乐](https://x.com/aj_dev_smith/status/2102504509637587339)** · @aj_dev_smith · ❤ 791
+
+<img src="https://upload.maynor1024.live/file/1791261816210_opus55-bass-music-written-javascript-587339.webp" width="240" alt="JavaScript 低音音乐" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+make some bass music with javascript
+```
+
+</details>
+
+---
+
+**[90 年代 Demoscene](https://x.com/gandamu_ml/status/2102919394775220530)** · @gandamu_ml · ❤ 775
+
+<img src="https://upload.maynor1024.live/file/1791261814358_opus55-90s-style-demoscene-c-opengl-220530.webp" width="240" alt="90 年代 Demoscene" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+I would like you to create a kickass, impressive 1990s style demoscene demo using this S3M track as the music. Prior to getting to work, please see how to best play and analyze the S3M track. This will be important since synchronization of effects and appropriateness of scenes to the musical vibe (and this song does have a variety of sections with different attitude) is essential to a great demoscene demo. Also prior to getting started, please research what kinds of effects, physics, etc. would be good to use in combination. Please use C/C++ -- with appropriate demoscene/embedded/console gamedev sensibilities to avoid needlessly bloating compile times -- with OpenGL. In some cases, blitting to surfaces in realtime may be appropriate.. while in others, using OpenGL or even shaders is appropriate as well. It should be planned and polished to be spectacular and shocking. This is Claude's way of really showing off to the world that it kicks ass.
+```
+
+</details>
+
+---
+
+**[一句话动效](https://x.com/leonabboud/status/2103576084499358051)** · @leonabboud · ❤ 746
+
+<img src="https://upload.maynor1024.live/file/1791261785282_opus55-one-sentence-showreel-prompt-358051.webp" width="240" alt="一句话动效" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+```
+
+</details>
+
+---
+
+**[“大气环流”地理讲解视频](https://x.com/akokoi1/status/2102606609574941028)** · @akokoi1 · ❤ 716
+
+<img src="https://upload.maynor1024.live/file/1791261791769_opus55-atmospheric-circulation-lesson-tutorial-941028.webp" width="240" alt="“大气环流”地理讲解视频" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+做一个动画，讲解高中地理知识点“大气环流”。风格轻松有趣，动画格式为线稿，添加合适的音乐，请务必做到引人入胜，字幕用中英双语，解说用TTS，如果 TTS 接口有关闭水印的参数就关掉，文档在TTS.md，API KEY 和音色分别是 .env 里的 APIKEY 和 VOICE，最终视频要能直接导出。
+```
+
+</details>
+
+---
+
+**[动效：让 Opus 5.5 讲述人类从诞生到制作出它的故事 🤯 花了…](https://x.com/songkeys/status/2102743212922384673)** · @songkeys · ❤ 424
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2102741054378360832/img/ItsKEXtZ75UNOn3v.jpg" width="240" alt="动效：让 Opus 5.5 讲述人类从诞生到制作出它的故事 🤯 花了…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a short origami / doodle-style animation showing humanity’s development, progress, and civilization from birth to the present, and ultimately the hatching of AI. AI then gradually develops and advances, eventually hatching today’s Opus 5.5 (you). Style: doodly, cute, warm, strongly narrative, no spoken language (simple text is OK, but don’t use too much explanatory/narrative text, because I want different civilizations to be able to understand it), poetic, moving, high quality.
+```
+
+</details>
+
+---
+
+**[Password vs Passkey 交互讲解](https://x.com/Tz_2022/status/2102838830285898214)** · @Tz_2022 · ❤ 378
+
+<img src="https://upload.maynor1024.live/file/1791261805949_opus55-password-passkey-interactive-explainer-898214.webp" width="240" alt="Password vs Passkey 交互讲解" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+给我一个可互动交互动画页面，讲解清楚 password 和 passkey 到底有什么区别，也包括它们的历史沿革，把它制作成一个小白也能看懂的讲解视频
+```
+
+</details>
+
+---
+
+**[讲解：Claude Opus 5.5 can make an…](https://x.com/alex_prompter/status/2103499977632997524)** · @alex_prompter · ❤ 372
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103499934280585216/img/Q9KDv9vq9R-KuDaY.jpg" width="240" alt="讲解：Claude Opus 5.5 can make an…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Adopt the role of an expert motion designer. Build a 30-second animated explainer for my business as a single HTML page. 5 scenes. The customer's problem, what I do, how it works in 3 steps, one proof point, and my name at the end. Bold text, smooth transitions, my brand colours. My business [DESCRIBE WHAT YOU SELL, WHO IT'S FOR AND YOUR COLOURS]
+```
+
+</details>
+
+---
+
+**[Opus 5.5 能力秀动效](https://x.com/HBCoop_/status/2107139305324122491)** · @HBCoop_ · ❤ 347
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2107139253583130624/img/gZf9BvcfG1Alqg5_.jpg" width="240" alt="Opus 5.5 能力秀动效" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create me a motion video of your choice, with the sole purpose of flexing Opus 5.5 capabilities.
+```
+
+</details>
+
+---
+
+**[Manim 导数教学视频](https://x.com/LinearUncle/status/2103128559174971663)** · @LinearUncle · ❤ 258
+
+<img src="https://upload.maynor1024.live/file/1791261791729_opus55-manim-derivative-lesson-971663.webp" width="240" alt="Manim 导数教学视频" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+请用Manim给我制作一个导数概念学习的视频，要求通俗易懂，并且有例子，引人思考。配音使用edge-tts
+```
+
+</details>
+
+---
+
+**[3D 场景：tried using the same prompt and…](https://x.com/__morse/status/2103485566570369333)** · @__morse · ❤ 230
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103485315197353984/img/FeKSVhnYw_pU1KM5.jpg" width="240" alt="3D 场景：tried using the same prompt and…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+<inputs>
+Ask me for: 8 to 12 UI states I want the shape to become (e.g. button, loader, player, slider, toggle, tabs, chart, command palette, toast), pure black and white or one accent color, and a royalty-free song around 120 BPM (e.g. Mixkit, free for commercial use).
+</inputs>
+
+<direction>
+Dribbble-level UI motion. One shape, never cut: every state is the same element morphing its size, radius and color while its content swaps with a short blur. A cursor drives every change with real clicks and drags. Light warm-gray canvas, black and white components, one clean UI font (Geist). Springs everywhere, a tiny overshoot at most. The camera zooms so each state fills the frame. The last frame is the first frame, so it loops.
+Banned: bouncy easing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, anything that looks like a template.
+</direction>
+
+<structure>
+120 BPM, 7 bars, something happens on every beat.
+Button → loader → check → dynamic island → music player with a play/pause morph → scrub the progress bar → it becomes a volume slider that stretches when dragged past max → a toggle flips on the beat → the knob becomes a liquid tab indicator → the tabs open into a chart that draws itself, with a tooltip on hover → it collapses into ⌘K → type to filter → enter → toast → back to the button.
+</structure>
+
+<build>
+1. One HTML file, square 1440x1440. Every style is computed from time inside seek(t): no CSS transitions, no timers, no state carried between frames.
+2. Springs are closed-form step responses. A value that changes target many times is the sum of one spring per change, so it stays a pure function of time.
+3. The tab indicator's two edges ride different springs, so the leading edge stretches ahead of the trailing one. Same trick for the toggle knob.
+4. Drags are direct manipulation: while the cursor is held, the value is computed from its position. On release it springs back from wherever it was.
+5. Analyze the song with numpy for the beat grid and start on a downbeat. Place every UI sound by its measured peak.
+6. Render with Playwright: 4 subframes per frame, blended with ffmpeg tmix for motion blur at 60fps.
+7. Render one frame per beat before the full render. Fix anything off the grid, cramped or hard to read.
+</build>
+
+<gotchas>
+Never put will-change on anything the camera scales or the text renders blurry. Text that swaps inside a morphing container needs its own enter and exit timing or it overlaps. Make the last frame identical to the first, cursor position and speed included, or the loop stutters.
+</gotchas>
+
+<start>
+Ask me for the inputs, then show me the state list on the beat grid before you write any code.
+</start>
+```
+
+</details>
+
+---
+
+**[讲解：Opus 5.5 is absolutely cracked at…](https://x.com/verbove/status/2103483957266268381)** · @verbove · ❤ 227
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103483857836134400/img/ymXwmW0WgvP80pxi.jpg" width="240" alt="讲解：Opus 5.5 is absolutely cracked at…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+<inputs> 
+Ask me for: 
+• my product + URL 
+• 8–12 UI states that tell its story 
+• the real data shown in each state 
+• brand colors + fonts + accent color 
+• required formats (1:1, 16:9, 9:16) 
+</inputs>
+
+<rules> 
+One HTML file. One canvas
+One draw(t) function
+
+No CSS transitions
+No timers
+No state carried between frames
+
+One shape, never cut
+
+Every state is the same element changing size, radius and color while the content swaps
+
+A cursor drives the sequence with real clicks, typing and one drag
+
+Real UI. Real data. No placeholders.
+
+</rules>
+<structure> 
+120 BPM grid
+
+Something happens on every bea
+
+logo → button → handle field → “is this you?” → loader → pin → globe filling with users → matches → tabs → RSVP → search → logo
+
+</structure>
+
+<motion> 
+Closed-form springs everywhere with only a tiny overshoot.
+
+If a value changes target multiple times, sum one spring per change
+
+Content enters after its container starts morphing and leaves before the next morph so text never overlaps
+
+Use a short blur on transitions
+
+Never fade black directly into the accent color. Move an accent element between states instead
+
+Make tab indicators stretch by putting each edge on a different spring
+
+Zoom the camera so every state fills the frame
+
+Make the last frame equal the first so the whole thing loops
+</motion>
+
+<export> 
+First render one frame per beat as a contact sheet
+
+Fix anything cramped or broken
+
+Then render every frame in headless Chrome at 60fps, averaging 6 subframes for motion blur
+
+Pipe into ffmpeg:
+H.264 + yuv420p
+
+Export all aspect ratios in parallel
+</export>
+
+motion design is becoming a prompt
+```
+
+</details>
+
+---
+
+**[动效：Opus 5.5 solves animation](https://x.com/daniel_mac8/status/2103824976713306214)** · @daniel_mac8 · ❤ 166
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103664903558942720/img/9Uv-bzhG6eSZ4z3P.jpg" width="240" alt="动效：Opus 5.5 solves animation" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+I want to try something different here. You should act as a  world-class animator and create an animation to go along with an  X post that talks about how Ultra Code and Claude Code are now  much more relevant due to the efficiency of Opus 5.5. You can use it without annihilating your usage limits 
+
+the style of the video here
+/Users/danielmcateer/Downloads/jvnZ3SyyxxajVatp.mp4
+
+What I had in mind was start with Claude Code in the terminal from the first attached video, with me navigating to the 'ultracode' reasoning effort, then exploding into a scene where the Claude icon characters similar to what's in the second video are shooting an action video and it's representing using Claude Code dynamic workflows editing a video.
+```
+
+</details>
+
+---
+
+**[动效：Since I am obsessed with painting…](https://x.com/ehsanik/status/2102885216692162993)** · @ehsanik · ❤ 159
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2102883642603380736/img/GlJU0XMsrqu9dlOY.jpg" width="240" alt="动效：Since I am obsessed with painting…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+can you search for the picture of Mona Lisa, then replicate it using mouse movement and brushes in JS paint using chrome?
+
+Follow-up:
+Ok now can you make a video of exactly what you just did? Showing every mouse movement and changes?
+```
+
+</details>
+
+---
+
+**[动效：WTF? Made with single prompt claude…](https://x.com/itisRazak/status/2103517930424332386)** · @itisRazak · ❤ 157
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103517880780541952/img/74giBGRx6iz9g6KA.jpg" width="240" alt="动效：WTF? Made with single prompt claude…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are. like it's your showreel - Go all out.
+```
+
+</details>
+
+---
+
+**[动效：Opus 5.5 işi aşmış durumda gerçekten](https://x.com/fire_ozgur/status/2103459971174130104)** · @fire_ozgur · ❤ 116
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103459235879059456/img/YuXk72J_lWynhi7U.jpg" width="240" alt="动效：Opus 5.5 işi aşmış durumda gerçekten" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+I want to know how good a graphic designer you are. To prove this to me, I want you to prepare a 15-second motion graphics video. I want you to do an introduction related to my account. I'm sharing my logo and my X cover image, use those too.
+```
+
+</details>
+
+---
+
+**[动效：WTF! omg i had to test it myself i…](https://x.com/gouthamjay8/status/2103816261339910269)** · @gouthamjay8 · ❤ 81
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103815750389768192/img/PsaYtA-4ptaOkHOs.jpg" width="240" alt="动效：WTF! omg i had to test it myself i…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+I want you to create a highly professional SaaS product launch video. Go and look up [website] Pick that, and then make sure to get actual assets and images and all of that stuff from the internet. Turn it into these typical, very professionally edited, motion-graphics-styled product launch videos that you see people making on Twitter when they launch new SaaS products (which are showing off the features, the benefits, and all of these things). It should show what an incredible motion designer you are, like it's your showreel for a resume. Go all out.
+```
+
+</details>
+
+---
+
+**[讲解：OMG .. I asked Claude OPUS 5.5 to…](https://x.com/ajith_io/status/2103800569584562538)** · @ajith_io · ❤ 62
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103800326029787136/img/YWu2Y3Nq01psafxf.jpg" width="240" alt="讲解：OMG .. I asked Claude OPUS 5.5 to…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are, like it's your showreel - go all out. Use the Oppenheimer theme music as inspiration, but compose it yourself.
+```
+
+</details>
+
+---
+
+**[动效：holy shii, gave OPUS a psychedelic…](https://x.com/monokern/status/2103563538828832979)** · @monokern · ❤ 55
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103563440631476224/img/DjAROE6KswcU3o4s.jpg" width="240" alt="动效：holy shii, gave OPUS a psychedelic…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, psychedelic and hypnotic. make it feel like a showreel piece. go all out.
+```
+
+</details>
+
+---
+
+**[动效：This is freaking crazy](https://x.com/1littlecoder/status/2103746736980378066)** · @1littlecoder · ❤ 51
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2103746474064683008/img/Hh__w6n4fEy2-50Q.jpg" width="240" alt="动效：This is freaking crazy" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk! avoid the border text or frames!
+```
+
+</details>
+
+---
+
+**[同题落地页：MiniMax M3.1 Flash vs Opus 5.5（96 倍价差）](https://x.com/de1lymoon/status/2112524119862370755)** · @de1lymoon · ❤ 51
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2112524059569254400/img/gYzcBdISoXO5jKpS.jpg" width="240" alt="同题落地页：MiniMax M3.1 Flash vs Opus 5.5（96 倍价差）" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+build a landing page for a retro computer you can take apart
+```
+
+</details>
+
+---
+
+**[动效：Use this prompt in Opus 5.5: “You…](https://x.com/hanifproduktif/status/2103404901451829311)** · @hanifproduktif · ❤ 49
+
+<img src="https://pbs.twimg.com/media/HTDLjf6awAAE1aR.jpg" width="240" alt="动效：Use this prompt in Opus 5.5: “You…" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+You are applying as a motion designer in my agency. Make 15s video to showcase your skills and capabilities. Send me a showreel
+```
+
+</details>
+
+---
+
+<!-- CARDS:END -->
+
 ## 目录 Contents
 
 - [🎮 游戏 · Games](#cat-game)（53）
