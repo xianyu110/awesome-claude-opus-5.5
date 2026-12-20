@@ -1,0 +1,1081 @@
+# Opus 5.5 案例索引
+
+> 共 **1034** 条案例，校验：**2026-12-20 13:22 (UTC+8)**。
+
+## 分类统计
+
+| 分类 | 案例数 |
+|---|---:|
+| 3D&WebGPU | 139 |
+| Agent&Workflow | 55 |
+| App&Tool | 78 |
+| Coding | 11 |
+| Comparison | 109 |
+| Game | 168 |
+| Other | 405 |
+| Web&UI | 53 |
+| Writing&Analysis | 16 |
+
+## 案例目录
+
+### 3D&WebGPU（139）
+
+- [Three.js 40 分钟作品](https://x.com/literallydenis/status/2103088660887318850) — @literallydenis
+- [新干线 5112 个物体](https://x.com/higgsfield_ai/status/2102507018372436264) — @higgsfield_ai
+- [Sakura Crossing](https://x.com/gmi_cloud/status/2102950788641501367) — @gmi_cloud
+- [折叠道路 3D 体验](https://x.com/chetanankola/status/2103001194696458512) — @chetanankola
+- [实时海岸模拟](https://x.com/hajimetwi3/status/2104381179151753464) — @hajimetwi3
+- [港口小镇漫游](https://x.com/chetanankola/status/2103393323520299428) — @chetanankola
+- [1906 年旧金山市场街](https://x.com/alexalbert__/status/2102466523164274839) — @alexalbert__
+- [日式庭院锦鲤池开源](https://x.com/SouranyPhomhome/status/2104273690796179513) — @SouranyPhomhome · [试玩](https://souranyp-stack.github.io/koi-pond-garden/)
+- [严岛神社 Blender](https://x.com/Ayu_AI_0912/status/2103737014508216515) — @Ayu_AI_0912
+- [亚特兰蒂斯漫游](https://x.com/DannyLimanseta/status/2103169095034400772) — @DannyLimanseta · [试玩](https://poseidia.vercel.app/)
+- [Willowmere 程序化世界](https://x.com/jurlycat/status/2104002281641542008) — @jurlycat
+- [外骨骼分析与重设计](https://x.com/higgsfield_ai/status/2102449278283313303) — @higgsfield_ai
+- [《第七区下层》箱庭城](https://x.com/akakuma0219/status/2103820733159981151) — @akakuma0219 · [试玩](https://claude.ai/artifact/Y4jDA8W423ZFWPJmi5ThKa)
+- [Tripo+Opus Blender 场景](https://x.com/manaimovie/status/2103138089790996843) — @manaimovie
+- [迈阿密海滩早晨漫游](https://x.com/prasenx/status/2104203568911966337) — @prasenx
+- [程序化建筑移植网页](https://x.com/chirovisuals/status/2104548658171834749) — @chirovisuals · [试玩](https://proceduralbuildings.chirostudio.xyz/)
+- [怪诞创意 3D 世界](https://x.com/LexnLin/status/2103194052850241739) — @LexnLin · [试玩](https://monolithwilds.vercel.app/)
+- [游戏级章鱼模型](https://x.com/higgsfield_ai/status/2102526940859232433) — @higgsfield_ai
+- [8 小时 three.js 作品](https://x.com/maxt3chno/status/2104283163413606580) — @maxt3chno
+- [电影运镜鹈鹕骑车 3D](https://x.com/alin_zone/status/2102608618751508947) — @alin_zone
+- [《桃花源记》Three.js 重制](https://x.com/dotey/status/2102940980379017293) — @dotey · [试玩](https://s.baoyu.io/files/taohuayuan/index.html)
+- [逼真 3D 水开源](https://x.com/Delroy715/status/2103305564973658114) — @Delroy715
+- [东京 3D 城市模拟器](https://x.com/xiaohua_888/status/2103037354101629157) — @xiaohua_888
+- [内罗毕国家博物馆 3D 导览](https://x.com/mohamedbakuly/status/2102746374450094323) — @mohamedbakuly · [试玩](https://museum-of-kenya.vercel.app/)
+- [Blender 动画风车](https://x.com/higgsfield_ai/status/2102453658889953717) — @higgsfield_ai
+- [照片重建建筑并模拟倒塌](https://x.com/higgsfield_ai/status/2102863017109291059) — @higgsfield_ai
+- [户型图转乐高房屋](https://x.com/emmanuel_2m/status/2104522746579271776) — @emmanuel_2m
+- [Waymo 自动驾驶车 3D 模型](https://x.com/HarshithLucky3/status/2101652326683668796) — @HarshithLucky3
+- [Blender 黏土动画 Skill](https://x.com/angrypenguinPNG/status/2103205636662341661) — @angrypenguinPNG
+- [WebGPU 水下鱼群](https://x.com/xingor_dev/status/2104170801205567960) — @xingor_dev · [试玩](https://threejs-fish.vercel.app/)
+- [平面图转 3D 模型](https://x.com/uncle_render/status/2103080046537904576) — @uncle_render
+- [Three.js 可玩场景](https://x.com/aokocax/status/2103011071820996673) — @aokocax
+- [Zillow 照片转 3D 漫游](https://x.com/realYunfanYe/status/2103917868287201727) — @realYunfanYe
+- [插画到 Godot 3D](https://x.com/akakuma0219/status/2103506875165859922) — @akakuma0219
+- [原生 3D 应用实时场景](https://x.com/wizardbrainz/status/2102680426573865160) — @wizardbrainz
+- [Roblox 场景 RTX 重构](https://x.com/Stravant/status/2103421703577874740) — @Stravant · [试玩](https://www.roblox.com/games/104522368023866/Crossroads-Uprez)
+- [AI 历史博物馆](https://x.com/RyanSael/status/2103021886045348073) — @RyanSael · [试玩](https://sael.net/ai-museum)
+- [3D 热带岛屿](https://x.com/tspy/status/2102971549490020641) — @tspy · [试玩](https://github.com/dgreenheck/tidewater)
+- [Blender 作品](https://x.com/Ayu_AI_0912/status/2104369837275512997) — @Ayu_AI_0912
+- [房间 2D+3D 实尺建模](https://x.com/dfeinition/status/2103226347355316292) — @dfeinition
+- [颐和园佛香阁](https://x.com/Saccc_c/status/2103778944835326223) — @Saccc_c
+- [三视图转 Blender 模型](https://x.com/npaka123/status/2102695787721584792) — @npaka123
+- [3D Xbox 手柄 + 展示视频](https://x.com/marmaduke091/status/2102506267755639143) — @marmaduke091
+- [程序化骑行 3D](https://x.com/0x0SojalSec/status/2103232621669220827) — @0x0SojalSec · [试玩](https://github.com/StarKnightt/summer-cycle)
+- [龙宫城 Blender](https://x.com/Ayu_AI_0912/status/2103669801554264378) — @Ayu_AI_0912
+- [插画转 3D 表情](https://x.com/DreamyCat_Miyu/status/2103924709238907033) — @DreamyCat_Miyu
+- [小型火箭设计与 3D 飞行模拟](https://x.com/IizukaSeita/status/2104100398369771739) — @IizukaSeita
+- [雨夜街角便利店](https://x.com/NFT_Chen/status/2102672063668670725) — @NFT_Chen
+- [Blender Agent Skill 作品](https://x.com/majidmanzarpour/status/2103255054274666983) — @majidmanzarpour · [试玩](https://github.com/majidmanzarpour/blender-game-skills)
+- [UE 赛博朋克城市](https://x.com/KanaWorks_AI/status/2104548455414980651) — @KanaWorks_AI
+- [交互式火焰爆炸](https://x.com/Aurelien_Gz/status/2104251332354085344) — @Aurelien_Gz
+- [《牛来骑车》3D 动画](https://x.com/yupi996/status/2102632124994191682) — @yupi996
+- [Unity VFX 粒子](https://x.com/_3912657840/status/2103417471063736729) — @_3912657840
+- [安纳西运河漫游](https://x.com/techartist_/status/2103933640392786274) — @techartist_
+- [金阁寺 CAD + Blender](https://x.com/Ayu_AI_0912/status/2103243328041132100) — @Ayu_AI_0912
+- [设计图到建筑动画](https://x.com/Ayu_AI_0912/status/2104405050550521952) — @Ayu_AI_0912
+- [怪兽模拟](https://x.com/majidmanzarpour/status/2102810710791401883) — @majidmanzarpour
+- [Tripo 角色精修](https://x.com/ShadeLurk/status/2103931764247003331) — @ShadeLurk
+- [名画 3D 化漫游](https://x.com/higgsfield_ai/status/2102514727956156600) — @higgsfield_ai
+- [施工计划 4D 模型](https://x.com/dobokuya77/status/2102579218953765071) — @dobokuya77
+- [GPU 毛发猫](https://x.com/scottstts/status/2102498299190079933) — @scottstts
+- [海边小鸟 Three.js](https://x.com/gruberbuilds/status/2102932664634249399) — @gruberbuilds
+- [百小时街景](https://x.com/notjazii/status/2103456279318736975) — @notjazii
+- [世界遗产绘本动画](https://x.com/Ayu_AI_0912/status/2103972633075425762) — @Ayu_AI_0912
+- [奔驰 G 级 3D 模型](https://x.com/srikanthvaluri/status/2102442400425927009) — @srikanthvaluri
+- [海鸥与浪花实时场景](https://x.com/gruberbuilds/status/2103179115608125901) — @gruberbuilds
+- [鹈鹕骑车测试](https://x.com/mylifcc/status/2102442484525842941) — @mylifcc
+- [全程序化世界（对照）](https://x.com/AndreiProvkin/status/2103914892109517008) — @AndreiProvkin
+- [Tripo 全身建模](https://x.com/Mikami_Gugenka/status/2104017412131881189) — @Mikami_Gugenka
+- [浅滩水面渲染](https://x.com/CTsuchinoko/status/2102612543487570296) — @CTsuchinoko
+- [Tripo+Opus 蒙皮与动画](https://x.com/fe_yukichi/status/2102773168889045250) — @fe_yukichi
+- [Blender 奔跑猎豹](https://x.com/HarshithLucky3/status/2103483330075443455) — @HarshithLucky3
+- [GLSL 鱼缸焦散](https://x.com/NicolaManzini/status/2103499771206156628) — @NicolaManzini · [试玩](https://threejseval.com/gallery?eval=fishtank)
+- [恒星一生 Singularity](https://x.com/techartist_/status/2104352888793477147) — @techartist_
+- [3D 角色流水线](https://x.com/baku_lab/status/2103777301918093631) — @baku_lab
+- [3D 直播间](https://x.com/balaena01/status/2103450061275586618) — @balaena01
+- [PLATEAU 长冈站像素地图](https://x.com/shi3z/status/2103377823906025683) — @shi3z
+- [Tripo 角色贴图生成](https://x.com/fe_yukichi/status/2102652098446082475) — @fe_yukichi
+- [$IMD 群体 3D 浏览器](https://x.com/0xfinne/status/2103165947616068011) — @0xfinne · [试玩](https://imd-town.0xfinne.com/)
+- [Three.js 预可视化](https://x.com/z933TfmXkaISSVc/status/2102758740483305832) — @z933TfmXkaISSVc
+- [宵川花火大会](https://x.com/akakuma0219/status/2103309649856663595) — @akakuma0219 · [试玩](https://claude.ai/artifact/Uj74eDTpzAAZVTTS9aRJJd)
+- [和服少女元宇宙展馆](https://x.com/tosawin/status/2103275055715332503) — @tosawin
+- [单图箱庭房间](https://x.com/fe_yukichi/status/2104477814275948815) — @fe_yukichi
+- [禅意庭园](https://x.com/jpschroeder/status/2102517099323416630) — @jpschroeder
+- [月光沼泽 Three.js](https://x.com/chetanankola/status/2104509574409769436) — @chetanankola
+- [Three.js 3D 空间](https://x.com/studio_veco/status/2102650069136933039) — @studio_veco
+- [图纸转 Blender 动画](https://x.com/Ayu_AI_0912/status/2103021748551872907) — @Ayu_AI_0912
+- [Three.js 猎豹](https://x.com/majidmanzarpour/status/2103452506680393979) — @majidmanzarpour
+- [黄石公园 Blender](https://x.com/badboyfoxy/status/2104470348909383891) — @badboyfoxy · [试玩](https://fire-vally.vercel.app)
+- [意大利风沉浸体验](https://x.com/titepommee/status/2103227983876260087) — @titepommee
+- [虚无企鹅恶搞](https://x.com/felixrieseberg/status/2104310106762678734) — @felixrieseberg
+- [VRM 化身配置](https://x.com/baku_lab/status/2104168081794732197) — @baku_lab
+- [$1874 3D 世界](https://x.com/HelloVyom/status/2104583115389956140) — @HelloVyom
+- [《红猪》空战 web3D](https://x.com/NFT_Chen/status/2103882415299350878) — @NFT_Chen
+- [复叶机动画](https://x.com/Shoji_ai/status/2104549952987041925) — @Shoji_ai
+- [Meta VR 眼镜模型 + CM](https://x.com/3DVR3/status/2103756080480387096) — @3DVR3
+- [3D 魔幻城市生成器](https://x.com/yupi996/status/2102750878575043010) — @yupi996
+- [木屋建造](https://x.com/Kashiko_AIart/status/2103419038827446688) — @Kashiko_AIart
+- [2077 霓虹城](https://x.com/NFT_Chen/status/2103184127151448412) — @NFT_Chen · [试玩](https://gordensun.github.io/neon-pixel-city)
+- [壇ノ浦之战 3D 再现](https://x.com/tetumemo/status/2102652072252584046) — @tetumemo
+- [可玩海岛 Three.js](https://x.com/vikktorrrre/status/2103511783000453229) — @vikktorrrre · [试玩](http://saltwind.netlify.app)
+- [Houdini 3D 建模](https://x.com/hectorVFX/status/2103247788662530093) — @hectorVFX
+- [FFT 海洋昼夜](https://x.com/nelsonpklark/status/2103955778793058500) — @nelsonpklark · [试玩](https://3d-experiences.vercel.app/maree)
+- [3D 人偶编舞](https://x.com/aiehon_aya/status/2104481234349175229) — @aiehon_aya
+- [乐高 KAFD](https://x.com/forbiddenkeygen/status/2103932498900394293) — @forbiddenkeygen
+- [火影忍者村庄世界](https://x.com/DrstaOne/status/2104103415181963585) — @DrstaOne
+- [盆栽床之间 Three.js](https://x.com/tonbistudio/status/2102629959416295796) — @tonbistudio
+- [赛博朋克城市 2D/3D](https://x.com/Gorden_Sun/status/2103079013615034692) — @Gorden_Sun · [试玩](https://gordensun.github.io/neon-pixel-city/)
+- [创生之柱 WebGL](https://x.com/zzzzshawn/status/2104234015691772059) — @zzzzshawn
+- [无人机装配一次成型](https://x.com/moaazsidat/status/2102954338205180154) — @moaazsidat
+- [一人称 3D 动画](https://x.com/fe_yukichi/status/2104020321640853856) — @fe_yukichi
+- [キハ40 列车铁桥场景](https://x.com/izutorishima/status/2102506238991065460) — @izutorishima
+- [机械蝴蝶与花](https://x.com/hayashimon1/status/2103129303752102075) — @hayashimon1
+- [自研 3D 软件卡通着色器](https://x.com/sekiun_creation/status/2103462799976575323) — @sekiun_creation
+- [Blender 巨龙绑定](https://x.com/majidmanzarpour/status/2103329376909561936) — @majidmanzarpour
+- [Roblox 环境美术](https://x.com/wappaboy/status/2104136889909531028) — @wappaboy
+- [三角函数赛道 Three.js](https://x.com/UNIBRACITY/status/2102733168079978540) — @UNIBRACITY
+- [Blender 体素 JRPG 影像](https://x.com/gunsturn_tw/status/2103089094666686850) — @gunsturn_tw
+- [天坛祈年殿 773 部件](https://x.com/LeeLinAI123/status/2103283985841557686) — @LeeLinAI123
+- [变形金刚开源项目](https://x.com/scottstts/status/2103260765847486734) — @scottstts · [试玩](https://transformer.scottsun.io)
+- [清明上河图 3D 等多项实测](https://x.com/nicekate8888/status/2102570558760337685) — @nicekate8888
+- [奥斯曼战役 3D 模拟](https://x.com/asilsorbay/status/2102749078123950133) — @asilsorbay · [试玩](https://www.youtube.com/watch?v=1-xgFsGT-IQ)
+- [Three.js 单提示](https://x.com/wzarok/status/2103530789510283635) — @wzarok
+- [应用里的 3D 小屋](https://x.com/miiimiiioo/status/2103253728660959285) — @miiimiiioo
+- [非人形 3D 动画](https://x.com/hayashimon1/status/2103748758962102274) — @hayashimon1
+- [物理 3D 文字动效](https://x.com/shota7180/status/2102662393083924612) — @shota7180
+- [Three.js + Julius 场景](https://x.com/PheonixTech17/status/2103227651506962534) — @PheonixTech17
+- [3D 别墅场景](https://x.com/srikanthvaluri/status/2101691334360965493) — @srikanthvaluri
+- [Ultracode 精致房间](https://x.com/oboroge9/status/2103228962315137315) — @oboroge9
+- [等距游戏风场景](https://x.com/SahilExec/status/2101720489127452678) — @SahilExec
+- [图纸到塔楼动画](https://x.com/aiehon_aya/status/2103771566605734331) — @aiehon_aya
+- [Live2D 建模](https://x.com/wd_kuyokuyo/status/2104519382731043117) — @wd_kuyokuyo
+- [鱼群 3D](https://x.com/koziii/status/2104548901722456336) — @koziii
+- [原画转 Blender 模型](https://x.com/IsekaiBardGuild/status/2103429022952915331) — @IsekaiBardGuild
+- [FreeCAD 外壳](https://x.com/sgkelrnvaroa/status/2104536604828406072) — @sgkelrnvaroa
+- [香槟塔](https://x.com/nakac_VRC/status/2104539536634327075) — @nakac_VRC
+- [Opus 操控 Blender 架空书房（续作）](https://x.com/shion_takk/status/2110896887096369573) — @shion_takk
+- [海陆空物流岛：Three.js 三维漫游](https://x.com/ianneo_ai/status/2110901063482237099) — @ianneo_ai
+- [自研引擎车库：纯代码 30 件道具](https://x.com/arcwrightengine/status/2110914844551528754) — @arcwrightengine
+
+### Agent&Workflow（55）
+
+- [多模型舞蹈动效](https://x.com/sankakuten91256/status/2103483923783373039) — @sankakuten91256
+- [12 台电脑协同发布片](https://x.com/higgsfield/status/2104573404552819196) — @higgsfield
+- [Abacus 双模型 3D 应用](https://x.com/bindureddy/status/2104447557023965696) — @bindureddy
+- [AE 骨骼驱动动效](https://x.com/aicreataro/status/2103757144789221819) — @aicreataro
+- [数十个 Opus Agent 并发](https://x.com/bridgemindai/status/2102824650317193456) — @bridgemindai
+- [舞蹈动效三步](https://x.com/AbaneChan/status/2103903213363806575) — @AbaneChan
+- [数字人口播自动剪辑流水线](https://x.com/leaf_sanren/status/2102745561732419772) — @leaf_sanren
+- [租房图纸到 CAD 与渲染](https://x.com/hashimoto_no14/status/2104199889207038132) — @hashimoto_no14
+- [AE + TTS 广告视频](https://x.com/seiiiiiiiiiiru/status/2103227982592831846) — @seiiiiiiiiiiru
+- [Python 动效转 AE 工程](https://x.com/sankakuten91256/status/2103672459392319995) — @sankakuten91256
+- [Meta Ads MCP 广告代理](https://x.com/PrajwalTomar_/status/2103862956211704144) — @PrajwalTomar_
+- [初级剪辑师 Skill 组合](https://x.com/lxfater/status/2104232636738588797) — @lxfater
+- [AI UGC 广告导演](https://x.com/danclipping/status/2104419282415133072) — @danclipping
+- [吉祥物宣传片流程](https://x.com/patchy_dog/status/2103862188624785635) — @patchy_dog
+- [预演到合成工作流](https://x.com/AiNamanari33743/status/2104550580366762492) — @AiNamanari33743
+- [短视频量产系统](https://x.com/Fujin_Metaverse/status/2103650121951117458) — @Fujin_Metaverse
+- [Devin 录制教程](https://x.com/dabit3/status/2104579506853785637) — @dabit3
+- [Opus 当经理的多模型流程](https://x.com/NFT_Chen/status/2103401780117938683) — @NFT_Chen · [试玩](https://github.com/yanauto/opus-manager)
+- [舞蹈 + 背景动效](https://x.com/Bizuku1903/status/2104067004760269268) — @Bizuku1903
+- [动态工作流 3 小时](https://x.com/daniel_mac8/status/2103570418573705612) — @daniel_mac8
+- [Grok 视频二次剪辑](https://x.com/Gorden_Sun/status/2104009748874141941) — @Gorden_Sun
+- [Blender 舞蹈动效](https://x.com/aicreataro/status/2104158282424483894) — @aicreataro
+- [Jev + Opus 交易 Bot](https://x.com/milesdeutscher/status/2104352391311360405) — @milesdeutscher
+- [Astra 主脑 + Opus 执行](https://x.com/TJwithAI/status/2103741081259315254) — @TJwithAI
+- [Jev 决策循环](https://x.com/gippp69/status/2104237895385071670) — @gippp69
+- [Open Minis 配置优化](https://x.com/viticci/status/2103030336674550093) — @viticci
+- [六顶思考帽 Subagent](https://x.com/Voxyz_ai/status/2104556744898957523) — @Voxyz_ai
+- [操控 After Effects 3D 运镜](https://x.com/aicreataro/status/2102736678939222154) — @aicreataro
+- [fable-advisor 多模型团队插件](https://x.com/daniel_mac8/status/2102513786016186672) — @daniel_mac8
+- [Blender 处理 AI 视频](https://x.com/aicreataro/status/2103121759096668418) — @aicreataro
+- [105 个 Agent 生成 Skill 库](https://x.com/Voxyz_ai/status/2104254744722383210) — @Voxyz_ai
+- [AE + Higgsfield 一提示](https://x.com/0xCrosss/status/2103841408977150450) — @0xCrosss
+- [DaVinci 调色与特效](https://x.com/sankakuten91256/status/2104507928619397267) — @sankakuten91256
+- [MP3 转讲解视频 Skill](https://x.com/howie_serious/status/2104196153608929593) — @howie_serious
+- [Jev 研究循环](https://x.com/de1lymoon/status/2104233471027675214) — @de1lymoon
+- [Higgsfield MCP 到 AE](https://x.com/sora19ai/status/2104031042680353145) — @sora19ai
+- [DaVinci MCP 剪辑](https://x.com/NickSpisak_/status/2103511092043628807) — @NickSpisak_
+- [Three.js 预演 + Flova](https://x.com/z933TfmXkaISSVc/status/2103655813059678331) — @z933TfmXkaISSVc
+- [筋斗云 CapCut 幕后](https://x.com/KanaWorks_AI/status/2104414963343220835) — @KanaWorks_AI
+- [猫咪唱歌多 Agent](https://x.com/Yuki27__/status/2103876599309279244) — @Yuki27__
+- [Flova AI 视频分镜流程](https://x.com/z933TfmXkaISSVc/status/2102967603069415810) — @z933TfmXkaISSVc
+- [OpenPencil 设计稿到前端](https://x.com/FiniYang/status/2102966180688662752) — @FiniYang
+- [自动交易 Bot](https://x.com/mogutrade/status/2103221158233747645) — @mogutrade
+- [Opus 单独全流程开发](https://x.com/TJwithAI/status/2104130705278316914) — @TJwithAI
+- [Blender 3D 广告牌 VFX](https://x.com/aicreataro/status/2103747772738597139) — @aicreataro
+- [Blender 预演 + Seedance](https://x.com/rewind02/status/2103491276989481244) — @rewind02
+- [每日市况短视频自动生成](https://x.com/i_love_profit/status/2102751441995935776) — @i_love_profit · [试玩](https://youtube.com/shorts/wqVvH5zwYVU?si=Sw7R4dQth-7elYkG)
+- [Jev 旅行规划](https://x.com/SolSt1ne/status/2103568244820910317) — @SolSt1ne
+- [24/7 交易 Agent](https://x.com/0xNonceSense/status/2102799163348124095) — @0xNonceSense
+- [Blender 镜头风格复刻](https://x.com/OriSilver/status/2102817977812824335) — @OriSilver
+- [多人设 Agent + 私人数据库](https://x.com/JohnnyBi_X/status/2103097034316173313) — @JohnnyBi_X
+- [HermesWorld MMO 重制](https://x.com/outsource_/status/2103257842706731427) — @outsource_
+- [URL 转发布视频 Agent](https://x.com/utpalnadiger/status/2103213888833765751) — @utpalnadiger · [试玩](http://opencomputer.dev)
+- [Blender 驾驶视角 V2V](https://x.com/IsekaiBardGuild/status/2103806447364776221) — @IsekaiBardGuild
+- [秋装 SKU 电商素材](https://x.com/hx831126/status/2104252593182757291) — @hx831126
+
+### App&Tool（78）
+
+- [强制开工 ToDo 应用](https://x.com/eta1ia/status/2103779108438077923) — @eta1ia
+- [AITuber 系统](https://x.com/manaimovie/status/2104008163561451923) — @manaimovie
+- [Roblox Studio UI 插件](https://x.com/MyCodeCoach/status/2103235914273370394) — @MyCodeCoach
+- [AirDrop HEIC 自动转换](https://x.com/okota_tsu_/status/2104211036534718882) — @okota_tsu_ · [试玩](https://github.com/yuuki00682200/AirDropConverter?tab=readme-ov-file)
+- [单图转 Live2D 式动画](https://x.com/manaimovie/status/2102797971570196520) — @manaimovie
+- [6 子 Agent 协作 CRM](https://x.com/adomicael/status/2103188137220427958) — @adomicael
+- [Letters Abroad 语言学习应用](https://x.com/anshuc/status/2102519201554690273) — @anshuc · [试玩](https://lettersabroad.app)
+- [iPhone Duo 适配](https://x.com/anshuc/status/2103598854801084824) — @anshuc
+- [爆款帖子预测器](https://x.com/0xMovez/status/2102853032698433864) — @0xMovez
+- [Live2D 动作追加](https://x.com/rotejin/status/2103384608301830297) — @rotejin
+- [Live2D 动作生成](https://x.com/shinshin86/status/2103037974242046335) — @shinshin86 · [试玩](https://github.com/shinshin86/live2d-add-motion-sample-web-ui)
+- [角色生成器](https://x.com/magnific/status/2104587476014964879) — @magnific
+- [301 个特效视频开源](https://x.com/yihui_indie/status/2104122905961595267) — @yihui_indie
+- [Still2Rig PSD 工具](https://x.com/shinshin86/status/2104194847527796828) — @shinshin86 · [试玩](https://github.com/shinshin86/still2rig-psd)
+- [Storycast 讲解视频生成](https://x.com/ailker/status/2103235288306774127) — @ailker · [试玩](https://storycast-fawn.vercel.app)
+- [Apple Mail CLI](https://x.com/viticci/status/2104570012241715639) — @viticci
+- [可视化 Claude Code 编排台](https://x.com/adocomplete/status/2103293477912268813) — @adocomplete
+- [CryptoGG](https://x.com/Gautamguptagg/status/2104193643376750909) — @Gautamguptagg
+- [Three.js 游戏开发 Skill](https://x.com/majidmanzarpour/status/2104536199214088496) — @majidmanzarpour · [试玩](https://github.com/majidmanzarpour/threejs-game-skills)
+- [音乐视频 Skill《The Math of You》](https://x.com/makevoid/status/2104216237794550018) — @makevoid
+- [直播弹幕 3D 空间排布](https://x.com/balaena01/status/2103636165907956131) — @balaena01
+- [PCB 外壳 3D 打印 + 宣传片](https://x.com/VectorCrossProd/status/2104093497561436573) — @VectorCrossProd
+- [卡路里追踪 App](https://x.com/anshuc/status/2104262648519156094) — @anshuc
+- [产品功能几分钟完成](https://x.com/decohack/status/2102621064518160485) — @decohack · [试玩](https://applore.app)
+- [商业视频 Skill](https://x.com/everestchris6/status/2104234619025682463) — @everestchris6 · [试玩](https://github.com/echris6/motion-video-kit)
+- [184 个 SwiftUI 文字动画](https://x.com/amos_gyamfi/status/2104216792877154656) — @amos_gyamfi · [试玩](https://github.com/amosgyamfi/SwiftUI-Agent-Thinking-Text-Animations)
+- [iPhone Duo 应用开发](https://x.com/rileybrown/status/2102826181376774152) — @rileybrown
+- [Opus5.5 案例提示词仓库](https://x.com/dashiAIxz/status/2104078086291779766) — @dashiAIxz · [试玩](https://github.com/chuspeeism/awesome-opus-5-5-videos)
+- [ドパドリル 学习 App](https://x.com/grmchn4ai/status/2104472064883298487) — @grmchn4ai · [试玩](https://github.com/grmchn/dopa-drill)
+- [AITuber OnAir 页面](https://x.com/shinshin86/status/2104557235804262491) — @shinshin86 · [试玩](https://start-aituber-with-ai-agent.aituberonair.com)
+- [SwiftUI 磁盘可视化](https://x.com/oskargroth/status/2104279384945508843) — @oskargroth
+- [git-story-film Skill](https://x.com/hylarucoder/status/2104076282107723935) — @hylarucoder
+- [Opus 设计的 PCB](https://x.com/VectorCrossProd/status/2103433380406968522) — @VectorCrossProd
+- [一次成型表情包生成器](https://x.com/witchof0x20/status/2102826282685960417) — @witchof0x20
+- [观众导演互动电影平台](https://x.com/henloitsjoyce/status/2103261956375466225) — @henloitsjoyce
+- [字面一 MCP](https://x.com/hirazi_illust/status/2104572058625790220) — @hirazi_illust
+- [算数练习 App](https://x.com/sora19ai/status/2103957310288826613) — @sora19ai
+- [复刻 Cursor 编辑器](https://x.com/yupi996/status/2102613214282518920) — @yupi996
+- [“看 Claude 画画”应用](https://x.com/petergyang/status/2102849349122470205) — @petergyang · [试玩](https://claude.ai/artifact/9sZD4wrf1MpWACjg83hK4r)
+- [HDMI 2.0 四选一 PCB](https://x.com/Michaelskywal/status/2103689118920098059) — @Michaelskywal
+- [书签 + 任务 Web 应用](https://x.com/pankajstwt/status/2104134991429226998) — @pankajstwt
+- [App 自动截图巡检](https://x.com/wallacex227/status/2103245000989659422) — @wallacex227
+- [手机农场管理软件](https://x.com/i9_15900ks/status/2102682611659481535) — @i9_15900ks
+- [Another World 动画播放器](https://x.com/gandamu_ml/status/2104402167906124280) — @gandamu_ml
+- [果冻软糖 App](https://x.com/konmari_tweet/status/2104139539547877428) — @konmari_tweet
+- [产品宣传视频 Skill](https://x.com/op7418/status/2104550098697073038) — @op7418
+- [Rust RSS 阅读器](https://x.com/p_ch/status/2103412000500195601) — @p_ch
+- [户型图 2D/3D 设计](https://x.com/akokoi1/status/2104520072014508316) — @akokoi1
+- [STM32 PCB](https://x.com/VectorCrossProd/status/2104376631276269875) — @VectorCrossProd
+- [Lemo-Opuscar 39 种风格](https://x.com/lemomo_ai/status/2103811634565415152) — @lemomo_ai
+- [Three.js 几何烘焙工具](https://x.com/mlperego/status/2104197677135143326) — @mlperego
+- [ゆっくり解説 Skill](https://x.com/itnavi2022/status/2103511661881758199) — @itnavi2022 · [试玩](https://drive.google.com/file/d/1bqLAD4NeUNZ6Wx_8abqlHWKp0zHM9tUV/view?usp=sharing)
+- [咖啡电动计量器](https://x.com/nalgami_vrc/status/2103797855072977269) — @nalgami_vrc
+- [HAYAGAWARI 作品集视频](https://x.com/shironagasu_ai/status/2104209032919826641) — @shironagasu_ai · [试玩](https://shironagasu-ai.github.io/hayagawari/)
+- [One：Agent 收件箱](https://x.com/ky__zo/status/2103276581770903837) — @ky__zo
+- [建筑课互动课件](https://x.com/readyfor2025/status/2103822058455265518) — @readyfor2025
+- [像素画 Skill](https://x.com/BeamManP/status/2103555482095149320) — @BeamManP
+- [GPU 水彩绘画平台](https://x.com/thebuggeddev/status/2104216955591012538) — @thebuggeddev · [试玩](https://aquarelle.wasmer.app/)
+- [ComfyUI 节点搭建](https://x.com/yuuri_aimanga/status/2103250625391890704) — @yuuri_aimanga
+- [flowith canvas](https://x.com/DerekNee/status/2103729728549220815) — @DerekNee
+- [SEO 内链分析工具](https://x.com/103kunnn/status/2103965334755815782) — @103kunnn
+- [Lemo-Opuscar 推荐](https://x.com/GoSailGlobal/status/2104028369688076457) — @GoSailGlobal
+- [无人机视频转 3D 房屋 Skill](https://x.com/doodlestein/status/2103233645985099952) — @doodlestein
+- [议事录可视化应用](https://x.com/koharu_ai_diary/status/2103069433598018012) — @koharu_ai_diary
+- [StandRig 物理可动立绘](https://x.com/sayaka_aiart/status/2103283219915575495) — @sayaka_aiart
+- [PDoomVideo 视频导演](https://x.com/neil_xbt/status/2104514453056139380) — @neil_xbt
+- [X 帖子卡片浏览工具](https://x.com/ai_unit_e/status/2104526545281040827) — @ai_unit_e
+- [像素精灵动画工具](https://x.com/Konoyo_Wowari/status/2104181867079770145) — @Konoyo_Wowari
+- [代码生成 PBR 材质](https://x.com/ankkala/status/2104256109196263500) — @ankkala
+- [网站评分报告应用](https://x.com/rewind02/status/2103063641045995812) — @rewind02
+- [jevmem 记忆工具](https://x.com/mika_systems/status/2103180115303670157) — @mika_systems
+- [Cuto 适配 iPhone Duo](https://x.com/icodesign_me/status/2103797248610238505) — @icodesign_me · [试玩](https://weekly.fatbobman.com/p/fatbobmans-swift-weekly-153)
+- [/session-story 技能](https://x.com/jake11moran/status/2103247490237825416) — @jake11moran · [试玩](https://github.com/heygen-com/hyperframes-community-skills/tree/master/skills/session-story)
+- [3D 角色作品集](https://x.com/aiehon_aya/status/2104530749311299930) — @aiehon_aya
+- [3D 扫描曲面提取](https://x.com/tokiryo/status/2104594248138113522) — @tokiryo
+- [GitViber Git 桌面工具](https://x.com/EmircanSahinX/status/2103256867803984131) — @EmircanSahinX
+- [实时字幕翻译工具](https://x.com/sanzhichazi1/status/2104574173163180192) — @sanzhichazi1 · [试玩](https://github.com/antyxiong333/ClipStash)
+- [牧田电池检测 App](https://x.com/bakuten_do/status/2104561239712231611) — @bakuten_do · [试玩](https://openbatteryinformation.github.io/)
+
+### Coding（11）
+
+- [Rust 移植 x86-64 汇编](https://x.com/dhh/status/2103595410921279635) — @dhh · [试玩](https://github.com/omacom/ttfx/pull/35/)
+- [T3 Code 流式 PR](https://x.com/theo/status/2103245685688771044) — @theo
+- [Mini 浏览器移植 Rust/Swift](https://x.com/rauchg/status/2104428800134013205) — @rauchg · [试玩](http://fx.sh)
+- [代码库优化提示词](https://x.com/milesdeutscher/status/2102837661493059770) — @milesdeutscher
+- [修 Bug 并附截图](https://x.com/gabrielbuzziv/status/2103222884776951933) — @gabrielbuzziv
+- [宝石迷阵移植 Mac](https://x.com/unixzii/status/2104231054550999473) — @unixzii
+- [24 小时真实仓库工作](https://x.com/SKatalystAI/status/2102786266655756619) — @SKatalystAI
+- [工程问题 GPT-6 vs Opus 5.5](https://x.com/Kay2289123/status/2102785743848612041) — @Kay2289123
+- [演出取消逻辑补全](https://x.com/sannosuke/status/2104405648192753992) — @sannosuke · [试玩](https://sannosuke.jp)
+- [前端暗坑排查](https://x.com/sannosuke/status/2103314826001072540) — @sannosuke
+- [iOS WebKit 问题修复](https://x.com/sannosuke/status/2103681006691889327) — @sannosuke · [试玩](https://www.sannosuke.jp)
+
+### Comparison（109）
+
+- [五模型 3D 打印桥梁](https://x.com/rpnickson/status/2104234974350111108) — @rpnickson
+- [武士游戏 Opus 5.5 vs Astra](https://x.com/higgsfield_ai/status/2102471046356177001) — @higgsfield_ai
+- [GPT-6 Astra vs Opus 5.5](https://x.com/Rixhabh__/status/2104225147184132310) — @Rixhabh__
+- [Blender 程序化镜头对比](https://x.com/Stefan_3D_AI/status/2102471841046786153) — @Stefan_3D_AI
+- [浮筒飞机物理 vs Gemini 4 Pro](https://x.com/AI_Screening/status/2103730716853117183) — @AI_Screening
+- [Blender 鹈鹕骑车 vs GPT-6 Sol](https://x.com/atomic_chat_hq/status/2102492834485895265) — @atomic_chat_hq · [试玩](https://atomic.chat)
+- [埃菲尔铁塔 Three.js 四模型](https://x.com/Bhavani_00007/status/2102795814355763277) — @Bhavani_00007
+- [狗拉雪橇赛车 vs Sol](https://x.com/higgsfield_ai/status/2102605729039605826) — @higgsfield_ai
+- [塞尔达时之笛三模型](https://x.com/ChrisGPT/status/2103281153017020640) — @ChrisGPT
+- [游戏 vs Sol](https://x.com/quadcode_ai/status/2103493431238570124) — @quadcode_ai
+- [软糖章鱼 vs Astra](https://x.com/vib3coded/status/2104466170275324190) — @vib3coded
+- [100 个编程环境横评](https://x.com/leo_linsky/status/2102890934556082496) — @leo_linsky · [试玩](http://gertlabs.com/spectate)
+- [3D 战略游戏 vs Sol](https://x.com/higgsfield_ai/status/2102829450983538866) — @higgsfield_ai
+- [PUBG 可玩游戏 vs Astra](https://x.com/emmanuel_2m/status/2102717178223235228) — @emmanuel_2m
+- [四模型同题对比](https://x.com/AI_Screening/status/2104104495391334753) — @AI_Screening
+- [无轮生物赛跑四模型](https://x.com/muratomo_app/status/2103677323090505926) — @muratomo_app
+- [蒙古征服可视化 vs Sol 6](https://x.com/YanqingCheng/status/2102566466121797767) — @YanqingCheng
+- [罗马军团兵 Blender](https://x.com/Gegam245074/status/2103552359892951095) — @Gegam245074
+- [3D 游戏开发 vs Sol](https://x.com/quadcode_ai/status/2103145510081052909) — @quadcode_ai
+- [日式樱花山谷 3D 网页 vs Astra](https://x.com/dotey/status/2102565403109085669) — @dotey · [试玩](https://s.baoyu.io/files/sakura-valley-opus-5-5.html)
+- [Blender 鹈鹕 vs Sol](https://x.com/akshdeeps_001/status/2103105995606282719) — @akshdeeps_001
+- [表盘改进 vs Astra](https://x.com/DaveShapi/status/2103220423051612380) — @DaveShapi
+- [飞行模拟 vs Fable 5](https://x.com/samuelrdt/status/2103420244018573385) — @samuelrdt
+- [电脑使用画马斯克 vs Sol](https://x.com/EvoLinkAi/status/2104405255329132694) — @EvoLinkAi
+- [四足动物动画 vs Seedance](https://x.com/luccacerf/status/2103243444579946609) — @luccacerf
+- [黑洞并合测试 vs Sol](https://x.com/bridgebench/status/2103091707021848921) — @bridgebench
+- [Blender 任务 vs Astra](https://x.com/zavrenn/status/2103181133198639614) — @zavrenn
+- [回到未来 DeLorean 场景对比](https://x.com/Stefan_3D_AI/status/2102502889512194348) — @Stefan_3D_AI
+- [3D 武士游戏 vs Astra](https://x.com/higgsfield_ai/status/2102899183342817578) — @higgsfield_ai
+- [Opus 4.6 → 5.5 网站演进](https://x.com/viktoroddy/status/2104511517064675421) — @viktoroddy
+- [产品发布动效 vs Sol](https://x.com/higgsfield_ai/status/2102603948989575661) — @higgsfield_ai
+- [虚构星球网站 Sol vs Opus](https://x.com/Kappaemme1926/status/2102729710174196022) — @Kappaemme1926
+- [Blender 同场景 vs Sol](https://x.com/alwayspriyesh/status/2102825084595609837) — @alwayspriyesh
+- [Zillow 照片 3D 漫游 vs Astra](https://x.com/noclipepe/status/2104229575928762770) — @noclipepe
+- [过夜长任务额度对比](https://x.com/ashen_one/status/2103853135957500295) — @ashen_one
+- [铲雪游戏 vs Sol](https://x.com/higgsfield_ai/status/2102813967567790420) — @higgsfield_ai
+- [动效 Fable 5.1 vs Opus 5.5](https://x.com/thismacapital/status/2104173625079451934) — @thismacapital
+- [3D 打印整理件 vs Astra](https://x.com/bentlegen/status/2104248076680765455) — @bentlegen
+- [同参考图 Opus 5.5 vs Astra vs Opus 5](https://x.com/noclipepe/status/2102464238493012270) — @noclipepe
+- [Minecraft 城堡 vs Astra](https://x.com/siyabuilt/status/2104519773404996076) — @siyabuilt
+- [3D 测试三模型](https://x.com/SahilExec/status/2104409722292240782) — @SahilExec
+- [宣传动画 vs GPT-6 Sol](https://x.com/0xLogicrw/status/2103053803386007607) — @0xLogicrw
+- [Copilot 幻灯片四模型](https://x.com/koichi_0221/status/2104218176536138004) — @koichi_0221
+- [Opus 代码喂 Astra](https://x.com/chetaslua/status/2104565092948062531) — @chetaslua
+- [东京塔外观内装 vs Astra](https://x.com/3DVR3/status/2104130422342852898) — @3DVR3
+- [一天实测 3D vs Astra](https://x.com/Stefan_3D_AI/status/2103113590446440763) — @Stefan_3D_AI · [试玩](https://youtu.be/2M1TEH6JPKc)
+- [Ultracode vs Astra Ultra](https://x.com/yasei_no_otoko/status/2104424286463414649) — @yasei_no_otoko
+- [前端抽卡测试 vs Fable 5.1](https://x.com/karminski3/status/2102479290420048093) — @karminski3
+- [小熊软糖 vs Astra](https://x.com/vib3coded/status/2104216141031780375) — @vib3coded
+- [三模型武士对决](https://x.com/hasibdreamer35/status/2104428267394736544) — @hasibdreamer35
+- [巨兽背上的世界 vs Sol](https://x.com/dansyu_callenge/status/2102865591035895925) — @dansyu_callenge
+- [飞机场景 Opus 5 vs 5.5](https://x.com/usutaku_channel/status/2102609133300224199) — @usutaku_channel
+- [灰度 Opus 5.5 vs Astra 同题](https://x.com/MaaSonder/status/2101991237855461821) — @MaaSonder
+- [解题视频 vs Astra](https://x.com/akokoi1/status/2103708700800409972) — @akokoi1
+- [机器人控制四模型](https://x.com/DJiafei/status/2104578089984671852) — @DJiafei
+- [Happy Wheels 复刻 vs Astra](https://x.com/Rahmanbarik/status/2104504619636511106) — @Rahmanbarik
+- [东京塔 3D 对决 vs Astra](https://x.com/seki_anos/status/2102675477257494615) — @seki_anos
+- [西瓜果冻 vs Astra](https://x.com/AiAircle34052/status/2104080846458429669) — @AiAircle34052
+- [游戏手感 vs Fable 5.1](https://x.com/rehan_shei/status/2102924598472020219) — @rehan_shei
+- [Grok 4.7 vs Opus 5.5 做游戏](https://x.com/mikepat711/status/2102788120794009754) — @mikepat711
+- [游戏 vs Sol（另一版）](https://x.com/RealFedeURU/status/2103551956098674957) — @RealFedeURU
+- [四模型三题横评](https://x.com/masahirochaen/status/2102698051945247224) — @masahirochaen
+- [多风格 JS 穿越 vs Fable](https://x.com/thaiscbranco_/status/2102871167388512355) — @thaiscbranco_
+- [大乱斗 vs Astra](https://x.com/AiFreak_tool/status/2104055441517105570) — @AiFreak_tool
+- [四份资料生成幻灯片 vs Sol](https://x.com/shota7180/status/2102580352657342673) — @shota7180
+- [浮筒飞机 vs Gemini 4 Pro](https://x.com/noclipepe/status/2104514748528107874) — @noclipepe
+- [程序化 Blender 场景 token 对比](https://x.com/SahilExec/status/2102738178532876360) — @SahilExec
+- [Waymo 车 Three.js 对比](https://x.com/karankendre/status/2102088929923260696) — @karankendre
+- [代码审计额度 vs Astra](https://x.com/PovilasKorop/status/2103809565678526719) — @PovilasKorop
+- [Blender 鹈鹕 vs Sol（3D）](https://x.com/Its_lakshya_ai/status/2103903083675959751) — @Its_lakshya_ai
+- [Quest3 3D 模型 vs Astra](https://x.com/3DVR3/status/2102656183186387182) — @3DVR3
+- [tscircuit 步进电机控制板 vs Sol](https://x.com/seveibar/status/2102605192818831541) — @seveibar
+- [可漫游清明上河图汴京 vs Sol](https://x.com/KKaWSB/status/2102665046568673765) — @KKaWSB · [试玩](https://silentfleetkk.github.io/qingming-bianjing/)
+- [自动演示视频 vs Astra](https://x.com/excel_niisan/status/2102719776984559798) — @excel_niisan
+- [像素动画 vs Codex](https://x.com/Kashiko_AIart/status/2103072245644239304) — @Kashiko_AIart
+- [各 effort 档同一应用](https://x.com/nateherk/status/2103223832362574046) — @nateherk
+- [3D 生成 Opus 5.5 vs Sol](https://x.com/aimlapi/status/2102515672710533417) — @aimlapi · [试玩](https://aimlapi.com)
+- [App 视频 vs Sol](https://x.com/ladiff31/status/2103929236302028934) — @ladiff31
+- [达里奥画像 vs Sol](https://x.com/KKaWSB/status/2103516079389811105) — @KKaWSB
+- [像素风格复刻 vs Nano Banana](https://x.com/KingBootoshi/status/2104165652986802346) — @KingBootoshi
+- [3D 打印义肢手 vs Sol](https://x.com/higgsfield_ai/status/2102547743319429290) — @higgsfield_ai
+- [可捏汉堡 vs Astra](https://x.com/noclipepe/status/2104344975890645130) — @noclipepe
+- [视频 Skill 迁移 vs Astra](https://x.com/GeekCatX/status/2104119556575002735) — @GeekCatX
+- [看板应用前端四模型对比](https://x.com/viticci/status/2102761188237168789) — @viticci
+- [狐狸动画 vs Astra](https://x.com/sino1782013/status/2103433664579412475) — @sino1782013
+- [3D 分工结论 vs Astra](https://x.com/rewind02/status/2104513088565150027) — @rewind02
+- [中世纪城堡 vs Astra](https://x.com/vib3coded/status/2103257687492374597) — @vib3coded
+- [“go all out”三模型](https://x.com/charliejhills/status/2104500966389399716) — @charliejhills · [试玩](https://charliehills.substack.com/p/claude-code-motion-graphics)
+- [SVG/特效多题测评 vs Sol](https://x.com/LufzzLiz/status/2102599435792581119) — @LufzzLiz
+- [3D 景观网页多模型对比](https://x.com/alin_zone/status/2102701111090008066) — @alin_zone
+- [视频生成 vs MiniMax H3](https://x.com/AI_RESKILL/status/2102982320211087394) — @AI_RESKILL
+- [动效复刻 vs Astra](https://x.com/onofumi_AI/status/2103732014277111818) — @onofumi_AI
+- [3D 效果 vs GPT-6 Sol](https://x.com/AIPlus_AISchool/status/2102640696306090316) — @AIPlus_AISchool
+- [3D 鹿威し三模型](https://x.com/mizugame_22/status/2103092704850632823) — @mizugame_22
+- [四模型赛车同提示对比](https://x.com/AI_Screening/status/2102762801806897610) — @AI_Screening
+- [主页重设计 vs Fable 5.1](https://x.com/lukas_margerie/status/2102821626060444145) — @lukas_margerie
+- [掌机发布站四模型](https://x.com/noclipepe/status/2103128319591936238) — @noclipepe
+- [啤酒桶射击 vs Astra](https://x.com/ManasJoshi76254/status/2102974643439308816) — @ManasJoshi76254
+- [人形角色建模 vs Sol](https://x.com/gimu_ai/status/2102546754269045096) — @gimu_ai
+- [同素材 vs Astra](https://x.com/Shuhei_Ohno/status/2103846782174445743) — @Shuhei_Ohno
+- [手绘风 vs Pexo](https://x.com/Muzammil_OX/status/2104483387972919522) — @Muzammil_OX
+- [唐人街 3D vs Astra](https://x.com/rionaifantasy/status/2104578692475167099) — @rionaifantasy
+- [失败画面动画 vs Astra](https://x.com/noclipepe/status/2103849572996911374) — @noclipepe
+- [赏月世界 vs Astra](https://x.com/Dstudio_ai/status/2103868112659755131) — @Dstudio_ai
+- [Magica 中 vs Sol](https://x.com/magica_ai/status/2103213098370728344) — @magica_ai
+- [像素女仆 vs Astra](https://x.com/tebasaki3D/status/2104519423109534101) — @tebasaki3D
+- [指示器组件 Opus 5 vs 5.5](https://x.com/Koke1024/status/2102478702856823131) — @Koke1024
+- [SVG 鹈鹕骑车 vs Sol](https://x.com/lumeroute/status/2102538655579709899) — @lumeroute
+- [同题对比：Gemini Argon vs Opus 5.5](https://x.com/sashikantsingh_/status/2110908201474589089) — @sashikantsingh_
+
+### Game（168）
+
+- [Splatoon 可玩版](https://x.com/JaydenDavisNC/status/2103357848961036304) — @JaydenDavisNC · [试玩](https://inkwave-six.vercel.app/)
+- [“电车难题不是问题”游戏](https://x.com/soyukke_game/status/2102641525071155565) — @soyukke_game
+- [塞尔达旷野之息风游戏](https://x.com/DannyLimanseta/status/2104215873120764032) — @DannyLimanseta · [试玩](https://wildbrush.vercel.app/)
+- [无人深空式探索](https://x.com/Rubzem/status/2104253584737230926) — @Rubzem
+- [Mario Kart 赛车游戏](https://x.com/bridgemindai/status/2102451997395866021) — @bridgemindai
+- [塞尔达时之笛复刻](https://x.com/LexnLin/status/2103282610948464811) — @LexnLin
+- [Unity 钓鱼游戏](https://x.com/ForkedPush/status/2103911086541951003) — @ForkedPush
+- [真三国无双（赵云 vs 300）](https://x.com/BubuStd/status/2102991290568954264) — @BubuStd · [试玩](https://bubucn.com/en/ai-model-evals/voxel-musou)
+- [一次成型 3D 游戏](https://x.com/t31kx/status/2104435752637710723) — @t31kx
+- [databallr ISO 篮球](https://x.com/databallr/status/2103592504386101512) — @databallr · [试玩](https://databallr.com/sixrings/iso/v3/)
+- [《像素上海》记忆收集游戏](https://x.com/ring_hyacinth/status/2102865595675050010) — @ring_hyacinth · [试玩](https://ringhyacinth.github.io/hyacinth.im-site/pixel-shanghai/)
+- [Jev 魔法 FPS](https://x.com/izumisatoshi05/status/2103438227885703299) — @izumisatoshi05 · [试玩](https://jev-spell.vercel.app/)
+- [零资产开放世界游戏](https://x.com/LexnLin/status/2102834362530079093) — @LexnLin · [试玩](https://arkenfall.site)
+- [鱼叉捕鱼游戏](https://x.com/nachat_dayo/status/2102773498037023140) — @nachat_dayo · [试玩](https://claude.ai/artifact/X7xKcMxVJjjoCZ9ZSYyFUa)
+- [开放世界完整任务](https://x.com/aniketjart/status/2104373368883662850) — @aniketjart · [试玩](https://app.usecrayon.ai/play/b42413e5-669e-4fb3-87d3-a3285567736c)
+- [The Forest 式生存](https://x.com/aipulseda1ly/status/2103352533657719230) — @aipulseda1ly
+- [Roblox 游戏一次成型](https://x.com/m_ferreira28/status/2102561495104291156) — @m_ferreira28
+- [《绘卷奇谭》Godot](https://x.com/KanaWorks_AI/status/2103333960805908585) — @KanaWorks_AI
+- [“原神级”Godot 游戏](https://x.com/IHayato/status/2103043212869026013) — @IHayato
+- [5 款 3D 小游戏合集](https://x.com/nachat_dayo/status/2103670680466366577) — @nachat_dayo · [试玩](https://cda-social.github.io/moritsuki/)
+- [3D 卡丁车](https://x.com/KenLin1985/status/2103866807954399530) — @KenLin1985 · [试玩](http://Karts.com)
+- [吉他店模拟器（变清版）](https://x.com/bijanbowen/status/2102532400353829356) — @bijanbowen
+- [Unity 第二款游戏](https://x.com/webasamoah/status/2104267945920930234) — @webasamoah
+- [星露谷 54 小时](https://x.com/ziwenxu_/status/2103312027359875458) — @ziwenxu_
+- [语音指挥宝可梦对战](https://x.com/didier_lopes/status/2104203064257228820) — @didier_lopes
+- [NBA 2K 风网页游戏](https://x.com/xingbugengming/status/2102768464893181963) — @xingbugengming
+- [Roblox 农场游戏](https://x.com/jakebball11/status/2104348949813641712) — @jakebball11
+- [Godot 3D 游戏](https://x.com/KanaWorks_AI/status/2102955708321062975) — @KanaWorks_AI
+- [UE5 方舟生存进化](https://x.com/smart_poly/status/2104271354904387905) — @smart_poly
+- [魔吉拉假面新区域 Mod](https://x.com/davis7/status/2103567411782078485) — @davis7
+- [涂鸦射击游戏（含 Boss）](https://x.com/cherry_mx_reds/status/2102449525944099320) — @cherry_mx_reds
+- [WoW 风游戏 36 小时](https://x.com/Stefan_3D_AI/status/2104558611968229776) — @Stefan_3D_AI · [试玩](https://youtu.be/doR2RhsneRA)
+- [Roblox 杀手游戏 3 小时](https://x.com/scarycatbite47/status/2103243022515507346) — @scarycatbite47
+- [僵尸游戏 60 分钟](https://x.com/bridgemindai/status/2102779480863396208) — @bridgemindai
+- [Minecraft 风完整游戏](https://x.com/lambda_funtaro/status/2103115036369760496) — @lambda_funtaro
+- [Unity 游戏 + 演示视频](https://x.com/rehan_shei/status/2103755997533839416) — @rehan_shei · [试玩](https://rehan-remade.github.io/hollow-crown/)
+- [巴基斯坦版动物森友会](https://x.com/ashen_one/status/2104208536029024685) — @ashen_one
+- [4v4 团队 FPS](https://x.com/doerstokyo342/status/2102691983777280093) — @doerstokyo342
+- [Pressure Wash Panic 全流程](https://x.com/chongdashu/status/2103497553191051321) — @chongdashu
+- [Vibe Coding 游戏](https://x.com/sonia_code/status/2103441886488990016) — @sonia_code
+- [3D 弹幕射击游戏](https://x.com/npaka123/status/2102594385758347548) — @npaka123
+- [清流钓鱼游戏](https://x.com/hayashimon1/status/2102737051057832358) — @hayashimon1 · [试玩](https://seiryu.miraicode.one/)
+- [广告里那款小游戏](https://x.com/rsensui/status/2102796039468253230) — @rsensui · [试玩](https://claude.ai/artifact/R6cDTuysyhJez7s1KTYQ1E)
+- [游戏王完整规则](https://x.com/Stravant/status/2103022003863355796) — @Stravant
+- [“难操作机器人”游戏](https://x.com/yoneapp/status/2103763268766760980) — @yoneapp
+- [Splatoon 复刻](https://x.com/halukik_0520/status/2103479541528481823) — @halukik_0520
+- [Astra 游戏二次打磨](https://x.com/akakuma0219/status/2102885421483229626) — @akakuma0219
+- [唯美贪吃蛇](https://x.com/xikhar/status/2102453761390383383) — @xikhar
+- [地牢游戏迭代与教程](https://x.com/jorge_coder/status/2104228372607881662) — @jorge_coder
+- [Abacus 3D 游戏平台](https://x.com/abacusai/status/2102996347171524614) — @abacusai
+- [GTA5 追车复刻](https://x.com/pracosm/status/2104226321933226163) — @pracosm
+- [Virtual Matter 世界](https://x.com/Data01/status/2104406657216237990) — @Data01
+- [ARPG《Amberbrook》](https://x.com/M__Houser/status/2104235113429008760) — @M__Houser
+- [科幻游戏（Combos Fun）](https://x.com/Bisma_hunn/status/2102738689260745043) — @Bisma_hunn
+- [多巴胺 Roblox 游戏](https://x.com/IHayato/status/2103997319284940856) — @IHayato
+- [卡牌游戏 White Stag](https://x.com/0xInk_/status/2104478335372070994) — @0xInk_
+- [波斯王子关卡](https://x.com/iannuttall/status/2102685186919932404) — @iannuttall
+- [Claw'd-o-matic 作曲游戏](https://x.com/aj_dev_smith/status/2103273003845091732) — @aj_dev_smith
+- [吉卜力风水下列车模拟](https://x.com/aniketjart/status/2102546641253478674) — @aniketjart · [试玩](https://app.usecrayon.ai/play/bda1b910-b840-48cb-bb4c-28d0cde29107)
+- [弹珠台复刻 + 致敬站](https://x.com/scheemunai/status/2104475552660824147) — @scheemunai · [试玩](http://JunkyardPinball.com)
+- [《万藏》像素 Roguelike](https://x.com/KanaWorks_AI/status/2103691326088962290) — @KanaWorks_AI
+- [横版攻城游戏 8 关](https://x.com/KanaWorks_AI/status/2102684116525437206) — @KanaWorks_AI
+- [模糊创意到游戏](https://x.com/Blushneyy/status/2103982297758228586) — @Blushneyy
+- [给儿子的 Minecraft 风游戏](https://x.com/ai_for_success/status/2103215824978997448) — @ai_for_success
+- [UE5 骑马战（受阻）](https://x.com/kiyoshi_shin/status/2104019933281817027) — @kiyoshi_shin
+- [横版射击游戏](https://x.com/act_pike/status/2103069520860717504) — @act_pike
+- [女儿做的游戏](https://x.com/IHayato/status/2102720189649637417) — @IHayato
+- [Roblox 1v1 卡牌](https://x.com/NiloTechInc/status/2103475493362340138) — @NiloTechInc
+- [Jet Moto 复刻](https://x.com/cherry_mx_reds/status/2102762471543144631) — @cherry_mx_reds
+- [乐天 BIG 攻略尝试](https://x.com/kailua26_dev/status/2104514365898838380) — @kailua26_dev
+- [Three.js 漂流游戏](https://x.com/Tino_Xu_/status/2102805556645990854) — @Tino_Xu_
+- [自创角色格斗游戏](https://x.com/AiFreak_tool/status/2102582031213613452) — @AiFreak_tool
+- [赛博朋克 Roguelike 射击](https://x.com/VORTEX_Promos/status/2103622389573505119) — @VORTEX_Promos
+- [かし子村模拟](https://x.com/Kashiko_AIart/status/2103808028160278699) — @Kashiko_AIart
+- [变形机甲赛车 Paper Racers](https://x.com/Grow_withAI/status/2102745329200435521) — @Grow_withAI
+- [SHINKENDO2 制作反思](https://x.com/R_Nikaido/status/2103056107749212458) — @R_Nikaido
+- [BO2 僵尸模式复刻](https://x.com/ZryMiller/status/2102869413456490666) — @ZryMiller
+- [无尽射击游戏](https://x.com/Andrew_Blumson/status/2103861788987068922) — @Andrew_Blumson · [试玩](https://two-pines.replit.app)
+- [沙中巨型 Boss 战](https://x.com/luta_ai/status/2104104694675292583) — @luta_ai
+- [抽卡演出](https://x.com/gigabit_million/status/2102688788237701568) — @gigabit_million · [试玩](https://astral-summon-luminous.gigabitmillion.chatgpt.site/)
+- [潜水艇探索游戏](https://x.com/Kashiko_AIart/status/2104043249627480373) — @Kashiko_AIart
+- [多款游戏与内容](https://x.com/nexustide400/status/2103852966063341618) — @nexustide400
+- [ロールキューブ](https://x.com/masato_24kw/status/2104498301152510373) — @masato_24kw
+- [チャンバラ游戏](https://x.com/R_Nikaido/status/2103462848303378834) — @R_Nikaido
+- [睡一觉的游戏骨架与介绍片](https://x.com/IntLab0000/status/2102917981596696584) — @IntLab0000
+- [一个提示的可玩游戏](https://x.com/Seanfrank/status/2103290180908240930) — @Seanfrank
+- [进击的巨人 Boss 战](https://x.com/sonnylazuardi/status/2104202707309641862) — @sonnylazuardi
+- [Mother2 战斗 Demo](https://x.com/kei31/status/2102575793373421608) — @kei31
+- [Vision Pro 传送门游戏](https://x.com/RoszykAdam/status/2103574860958175339) — @RoszykAdam
+- [GameCube 游戏一次成型](https://x.com/davidpwalter/status/2104431321871167860) — @davidpwalter
+- [Opus 构思 + Sol 实现游戏](https://x.com/takuto_lifeos/status/2102880697467732080) — @takuto_lifeos
+- [5 赛道赛车游戏](https://x.com/Ao_tofu_2/status/2102570834057728470) — @Ao_tofu_2 · [试玩](https://aotofu.github.io/pdf-hosting/pixel-buddy-blaster.html)
+- [免登录免费游戏](https://x.com/mojahitsuji1/status/2103861825742028862) — @mojahitsuji1 · [试玩](https://hitsuji-survivor.pages.dev/)
+- [深海恐怖游戏](https://x.com/ggsimm/status/2102882622053535814) — @ggsimm
+- [图片参考一提示游戏](https://x.com/TesanaAI/status/2104266771662545062) — @TesanaAI
+- [泥巴游戏](https://x.com/mimosa_qsm/status/2104475392761598236) — @mimosa_qsm · [试玩](https://mimqsm-mud.vercel.app/)
+- [Roblox 游戏开发](https://x.com/IHayato/status/2103457930809070008) — @IHayato
+- [索尼克风游戏](https://x.com/AIeseshi/status/2102778306827633024) — @AIeseshi
+- [浏览器使命召唤](https://x.com/HelloVyom/status/2103746930904010954) — @HelloVyom
+- [X 时间线弹幕射击](https://x.com/djrio_vr/status/2104493551686242456) — @djrio_vr
+- [樱花谷拍照游戏](https://x.com/AbhinavXJ/status/2104225686189994186) — @AbhinavXJ
+- [原神挑战（UE）](https://x.com/matabee_GTO/status/2104031369936728332) — @matabee_GTO
+- [Unity 版 MV 主题游戏](https://x.com/ruku_practice/status/2102660297928638783) — @ruku_practice
+- [肌肉男射击游戏](https://x.com/azukichan_ai_/status/2103041695420207407) — @azukichan_ai_
+- [梵高画中找猫](https://x.com/MandelDuck/status/2103802923465768972) — @MandelDuck · [试玩](https://mandelduck.com/vincents-cats/)
+- [格斗游戏 CHRONO FIGHT](https://x.com/szounft/status/2103748589218615747) — @szounft · [试玩](https://shinnzou2003-cpu.github.io/SUZUNEBATTLE/)
+- [图像生成版大乱斗](https://x.com/shi3z/status/2102693511124713497) — @shi3z
+- [儿童益智游戏](https://x.com/yoneapp/status/2103434740791726374) — @yoneapp
+- [亲子 Roblox 原型](https://x.com/sora19ai/status/2104169366468354297) — @sora19ai
+- [5 分钟 Roblox](https://x.com/JohnKlerAI/status/2103593367284408448) — @JohnKlerAI
+- [TPS + 足球游戏](https://x.com/akihiro_genai/status/2103738817605926919) — @akihiro_genai
+- [两款完整游戏](https://x.com/MrChickenRocket/status/2103255651887849607) — @MrChickenRocket
+- [只狼 Boss 战](https://x.com/0x0SojalSec/status/2103231007025668364) — @0x0SojalSec
+- [Minecraft 复刻第二部分](https://x.com/kepochnik/status/2103867115044237752) — @kepochnik
+- [黑魂风游戏](https://x.com/milbon_/status/2102918841366122524) — @milbon_
+- [大乱斗式大逃杀](https://x.com/ruku_practice/status/2103099638517813292) — @ruku_practice
+- [大型冒险游戏 Epicurious](https://x.com/AiBreakfast/status/2102812910418636971) — @AiBreakfast
+- [18 洞 3D 迷你高尔夫](https://x.com/_nilni/status/2102888737311203824) — @_nilni
+- [手游像素特效](https://x.com/shariworks/status/2103441862300467475) — @shariworks
+- [五阵营卡牌游戏](https://x.com/0xInk_/status/2104284816816607437) — @0xInk_
+- [真三国无双个人复刻](https://x.com/yonkuro_awesome/status/2103018861394301060) — @yonkuro_awesome
+- [小猫游戏（父子共创）](https://x.com/ryuji_9apps/status/2103771010734727555) — @ryuji_9apps
+- [MV 滑块拼图](https://x.com/z933TfmXkaISSVc/status/2104274172281229711) — @z933TfmXkaISSVc
+- [《P.S.》续作游戏](https://x.com/8co28/status/2102574147725562255) — @8co28
+- [暴风雪小屋守火 3D 游戏](https://x.com/masahirochaen/status/2102642693234925949) — @masahirochaen · [试玩](https://claude.ai/artifact/CTwZvVht925eAN3Kh9z42P)
+- [战棋 RPG 战斗场景](https://x.com/stella_24r/status/2103253988011635091) — @stella_24r
+- [浏览器 3D 游戏第三版](https://x.com/ScaleWthAI/status/2104243186596184367) — @ScaleWthAI
+- [three.js 游戏](https://x.com/wescld/status/2104327318722294172) — @wescld
+- [哈利波特式魔法学院游戏](https://x.com/TesanaAI/status/2104070840568750129) — @TesanaAI
+- [一句话游戏 + 宣传视频](https://x.com/leo_xiaolei/status/2102963423516701098) — @leo_xiaolei · [试玩](https://threerocks.xyz/hall#shelf)
+- [Roguelike + Workflow 游戏](https://x.com/unsu0707/status/2103684554037051431) — @unsu0707
+- [浏览器飞行模拟器](https://x.com/jaredctate/status/2102532423196266502) — @jaredctate
+- [3D 植物大战僵尸 2](https://x.com/atomic_chat_hq/status/2103499755661955198) — @atomic_chat_hq · [试玩](https://atomic.chat)
+- [“多巴胺点击器”](https://x.com/IHayato/status/2103602246118428733) — @IHayato · [试玩](https://vibe.co.jp/dopamin/)
+- [3D Mario Kart 竞速](https://x.com/0x0SojalSec/status/2102533694040977856) — @0x0SojalSec
+- [柴犬小镇休闲游戏](https://x.com/SanChanRun/status/2103396137931866126) — @SanChanRun
+- [Vibemaker 魂系 Boss](https://x.com/wizardbrainz/status/2104227087880204462) — @wizardbrainz
+- [三国无双开源版](https://x.com/cnyzgkc/status/2103140410453569565) — @cnyzgkc · [试玩](https://bubucn.com/en/ai-model-evals/voxel-musou#play)
+- [跳伞游戏](https://x.com/k2sbhai/status/2103975686331633965) — @k2sbhai
+- [机器鸽拍照游戏](https://x.com/ryuji_9apps/status/2104165133211906337) — @ryuji_9apps
+- [水物理游戏](https://x.com/k2sbhai/status/2104361445152444615) — @k2sbhai · [试玩](https://hanakawa-boat-game.vercel.app)
+- [HTML Minecraft 测试](https://x.com/luckeyfaraday/status/2102479021389004934) — @luckeyfaraday
+- [Replit Minecraft](https://x.com/JacobEisner4/status/2103208135368540269) — @JacobEisner4 · [试玩](https://voxel-survival-sandbox.replit.app)
+- [开放城市驾驶游戏更新](https://x.com/TusharXo/status/2103662161432399941) — @TusharXo · [试玩](https://app.usecrayon.ai/play/63d2fb01-822b-4f34-88dc-f21444efda59)
+- [DEUS 黑暗奇幻 Boss Rush](https://x.com/majidmanzarpour/status/2104386614378066043) — @majidmanzarpour
+- [雪地摩托 Agent](https://x.com/0xtonixie/status/2102971462592397645) — @0xtonixie · [试玩](https://agent.creao.ai/install/9901241f-8749-4da2-a280-4982745e00c2?version=925466a2-0e31-4ea1-929b-c269bd2ccfc3)
+- [朋友聚会游戏重制](https://x.com/ayhankorkmaz_/status/2103911499408577015) — @ayhankorkmaz_
+- [“世界最好玩游戏”挑战](https://x.com/coyane_ai/status/2103668069801624015) — @coyane_ai · [试玩](https://coyane-bloomkeeper.pages.dev/)
+- [弹幕生存游戏](https://x.com/Gorden_Sun/status/2102941966556434610) — @Gorden_Sun · [试玩](https://gordensun.github.io/last-firewall/)
+- [和风 Roguelike 卡牌](https://x.com/gigabit_million/status/2103023800006881731) — @gigabit_million · [试玩](https://claude.ai/artifact/Dar81WsRty7ye6geGk12wK)
+- [魂系角色控制器](https://x.com/MrCollison/status/2103225264860024954) — @MrCollison
+- [深海生存游戏](https://x.com/enya_orc/status/2103276759802396985) — @enya_orc
+- [双人合作银行劫案](https://x.com/0xChuckstock/status/2103860143163162702) — @0xChuckstock
+- [醉酒工作游戏](https://x.com/Koots2021/status/2104532763768676638) — @Koots2021
+- [NetHack 风 3D Rogue](https://x.com/z_zabaglione/status/2103398203857285466) — @z_zabaglione
+- [神庙逃亡](https://x.com/anshnanda/status/2103224492319482268) — @anshnanda
+- [两提示神庙逃亡](https://x.com/learn2vibecode/status/2103232512856359406) — @learn2vibecode
+- [手机上克隆宝可梦黑白](https://x.com/anshnanda/status/2103270482648744039) — @anshnanda
+- [多巴胺过山车](https://x.com/0235_jp/status/2104567471428554966) — @0235_jp · [试玩](https://youtu.be/jfeqzMSZkgQ)
+- [ASTER JRPG 画面检查](https://x.com/kiyotouLab/status/2103780518408200355) — @kiyotouLab
+- [方块游戏](https://x.com/pontamux/status/2104512734251639174) — @pontamux
+- [角色动作游戏](https://x.com/slymeria_23/status/2104524210504933874) — @slymeria_23
+- [马特霍恩 POV 滑雪：真实高程霓虹夜](https://x.com/techartist_/status/2110906072022097996) — @techartist_
+- [小王子：穿越群星（3D 剧情游戏）](https://x.com/Huahuazo/status/2110888201137311748) — @Huahuazo · [试玩](https://littleprince.dev)
+- [Fleet Week 喷气机浏览器游戏](https://x.com/aniketjart/status/2110902539453599928) — @aniketjart · [试玩](https://app.usecrayon.ai/play/4b40fc26-472f-4643-b2e3-78fbba1dde74)
+- [Roblox 海怪生存：鲨与血月](https://x.com/marquesbuilds/status/2110916836678373820) — @marquesbuilds
+- [Atomic Bomberman：Opus 5.5 重制](https://github.com/danieldownes/AtomicBomberman) — @danieldownes · [试玩](https://danieldownes.github.io/AtomicBomberman/)
+- [Pizza Worm：1995 复古一键移植](https://github.com/danieldownes/PizzaWorm) — @danieldownes · [试玩](https://danieldownes.github.io/PizzaWorm/)
+
+### Other（405）
+
+- [动效设计开源模板](https://x.com/twoclipping/status/2103273003555402193) — @twoclipping
+- [AI 简史 3 分钟短片](https://x.com/kimmonismus/status/2102844654169575547) — @kimmonismus
+- [动效制作原理讲解](https://x.com/aiehon_aya/status/2103403361022419005) — @aiehon_aya
+- [法国理论分析转视频](https://x.com/brivael/status/2104216601864106226) — @brivael
+- [CUDA 优化音乐视频](https://x.com/elliotarledge/status/2104096029847277687) — @elliotarledge
+- [UX 决策讲解动画](https://x.com/moguzbulbul/status/2104206095313215591) — @moguzbulbul
+- [SQLite 源码讲解视频](https://x.com/deedydas/status/2104391577091407965) — @deedydas
+- [自我展示 Demoscene](https://x.com/JustinPerea/status/2102893186330841502) — @JustinPerea
+- [随机微分方程讲解视频](https://x.com/tommy_love123/status/2103263710517350418) — @tommy_love123
+- [《什么是 Transformer》](https://x.com/dotey/status/2103683057689522564) — @dotey
+- [ClimbX 20 分钟动效](https://x.com/DanielSmidstrup/status/2104013515623170390) — @DanielSmidstrup
+- [莱顿弗罗斯特白板动画](https://x.com/realYunfanYe/status/2103496245343916158) — @realYunfanYe
+- [16 个动效教程](https://x.com/charliejhills/status/2103893708550914076) — @charliejhills · [试玩](https://charliehills.substack.com/p/opus-55-motion-graphics)
+- [虚构日历 App 发布片](https://x.com/LexnLin/status/2104148233106723099) — @LexnLin
+- [UMAP 讲解视频](https://x.com/goodside/status/2103505085292593220) — @goodside
+- [Ultracode 12 小时发布片](https://x.com/gauravsbuilding/status/2104370091672711402) — @gauravsbuilding
+- [一句话代码视频](https://x.com/VincentWei93/status/2103381720410333314) — @VincentWei93
+- [《Sweet Tooth》动画](https://x.com/cherry_mx_reds/status/2102472218269900876) — @cherry_mx_reds
+- [比特币史 3 分钟](https://x.com/intangiblecoins/status/2103895476319969685) — @intangiblecoins
+- [15 秒自我介绍视频](https://x.com/mmmiyama_D/status/2103384986661671058) — @mmmiyama_D
+- [参考驱动动效复刻](https://x.com/notdwd/status/2104401208958230764) — @notdwd
+- [《Oktoberfest》动画](https://x.com/cherry_mx_reds/status/2102493303388475855) — @cherry_mx_reds
+- [一次成型视频](https://x.com/shapelayer/status/2102562623824757136) — @shapelayer
+- [Tesseract 专业动效](https://x.com/trymirage/status/2103542300844474452) — @trymirage
+- [15 分钟动效](https://x.com/vikktorrrre/status/2103829638799618407) — @vikktorrrre
+- [《芯片简史》](https://x.com/AndyL5cc/status/2104437066755125601) — @AndyL5cc
+- [JavaScript 低音音乐](https://x.com/aj_dev_smith/status/2102504509637587339) — @aj_dev_smith
+- [xhigh 动效简历](https://x.com/robj3d3/status/2103875898349088830) — @robj3d3
+- [90 年代 Demoscene](https://x.com/gandamu_ml/status/2102919394775220530) — @gandamu_ml
+- [“大气环流”地理讲解视频](https://x.com/akokoi1/status/2102606609574941028) — @akokoi1
+- [中秋拼贴风动画](https://x.com/ring_hyacinth/status/2102986085328716066) — @ring_hyacinth
+- [图片生成光追动画](https://x.com/ALSK_ai/status/2103135536634630632) — @ALSK_ai
+- [记账 App 宣传片](https://x.com/gonahmias/status/2102893439159251247) — @gonahmias
+- [赛璐璐风动画](https://x.com/IndraVahan/status/2104280029442331015) — @IndraVahan
+- [一句话动效](https://x.com/leonabboud/status/2103576084499358051) — @leonabboud
+- [Connections 风 AI 史视频](https://x.com/emollick/status/2104402002868592659) — @emollick
+- [“感受 AGI”提示词作品](https://x.com/aiedge_/status/2102934800357367920) — @aiedge_
+- [数据中心视频](https://x.com/venturetwins/status/2104426244414800159) — @venturetwins
+- [“全错”密室逃脱 VTR](https://x.com/moya_vc/status/2103681038862147977) — @moya_vc
+- [舞蹈视频叠加动效](https://x.com/AiNamanari33743/status/2104154745988587531) — @AiNamanari33743
+- [操控 Higgsfield+AE 做发布视频](https://x.com/seiiiiiiiiiiru/status/2102636308707287201) — @seiiiiiiiiiiru
+- [3 亿 token 视频](https://x.com/bitfish/status/2103647787795824856) — @bitfish
+- [一次成型动画](https://x.com/AndrewOnXYZ/status/2102089270747886043) — @AndrewOnXYZ
+- [Opus 自述身世视频](https://x.com/SkyeSharkie/status/2103167053737980177) — @SkyeSharkie
+- [特殊相对论剪纸风动画](https://x.com/masahirochaen/status/2102722719502704941) — @masahirochaen
+- [Remotion 动效流程](https://x.com/direkturcrypto/status/2104404941746172080) — @direkturcrypto
+- [《Runaway》歌词视频](https://x.com/blueemi99/status/2104323319365275785) — @blueemi99
+- [JIZURA 图形动效 MV](https://x.com/8co28/status/2102680701762216081) — @8co28
+- [mtioon 一提示视频](https://x.com/javiiarchive/status/2103897550449516644) — @javiiarchive · [试玩](https://mtioon.com)
+- [CodePilot 产品宣传片](https://x.com/op7418/status/2103148288400924827) — @op7418
+- [旋转轴工程史动画](https://x.com/ootamato/status/2103099960069873856) — @ootamato
+- [海战 Roguelike 游戏 PV](https://x.com/ootamato/status/2103752104892612736) — @ootamato
+- [未踏 Junior PV](https://x.com/ukkaripon/status/2103457656723939690) — @ukkaripon
+- [色替换软件介绍片](https://x.com/gesoikuo3/status/2103723885204254734) — @gesoikuo3 · [试玩](https://github.com/gesoikuo/color-converter-gui)
+- [《猿蟹合战》动画](https://x.com/AIPlus_AISchool/status/2103316853271769126) — @AIPlus_AISchool
+- [“让人惊叹”自由创作](https://x.com/AxtonLiu/status/2103288413969621231) — @AxtonLiu
+- [低成本广告教程](https://x.com/Lucas_IA_/status/2103152093733253544) — @Lucas_IA_
+- [产品更新动效](https://x.com/SebastianRoehl/status/2103912457836323096) — @SebastianRoehl
+- [复刻自家发布视频](https://x.com/ajaypv4/status/2103061895725080692) — @ajaypv4
+- [真人口播改线稿动画](https://x.com/AxtonLiu/status/2102827887732932956) — @AxtonLiu
+- [预测下一个提示](https://x.com/elliotarledge/status/2104294957095997882) — @elliotarledge
+- [零成本 JS 视频](https://x.com/Lucas_IA_/status/2102757164158689759) — @Lucas_IA_
+- [6 段配音 Demo 视频](https://x.com/nicekate8888/status/2104203192657649801) — @nicekate8888
+- [HyperFrames PV](https://x.com/Majin_AppSheet/status/2103497319899693327) — @Majin_AppSheet
+- [WebGL2 光追动效](https://x.com/akiy_8/status/2103434383218872503) — @akiy_8
+- [会话转视频](https://x.com/shneural/status/2103472385563459833) — @shneural
+- [制作花絮视频](https://x.com/hello_sugimoto/status/2103514349901926401) — @hello_sugimoto
+- [JS 逐帧叙事短片](https://x.com/kevin_t_ngo/status/2104213302624821647) — @kevin_t_ngo
+- [美国历史沙画动画](https://x.com/Michaelzsguo/status/2102592355165782312) — @Michaelzsguo
+- [6 分钟教育视频一次生成](https://x.com/0x0funky/status/2102736587708854585) — @0x0funky
+- [Unciv 对战纪录片](https://x.com/Angaisb_/status/2104253151037808885) — @Angaisb_
+- [纯代码 3D 影像](https://x.com/gunsturn_tw/status/2103393070058529016) — @gunsturn_tw
+- [DevDay 预热视频](https://x.com/argofowl/status/2104527370074083435) — @argofowl
+- [一句话宣传片](https://x.com/berryxia/status/2103391717894566368) — @berryxia
+- [宣传/教材动画](https://x.com/mahiru35628/status/2102802579499700704) — @mahiru35628
+- [HyperFrames 教程](https://x.com/thayto_dev/status/2104200591278739735) — @thayto_dev
+- [极限提示词作品](https://x.com/pradeepXkapoor/status/2103229896592179388) — @pradeepXkapoor
+- [简易合成器与曲子](https://x.com/unixzii/status/2102842681617760361) — @unixzii
+- [病毒视频电影级复刻](https://x.com/jackfriks/status/2104411224352117058) — @jackfriks
+- [单提示视频](https://x.com/kentcdodds/status/2103638102333858193) — @kentcdodds
+- [MV《爆腾☆公主》](https://x.com/AbaneChan/status/2104419769856438543) — @AbaneChan · [试玩](https://www.youtube.com/watch?v=zv2ZE9G0w_E)
+- [Squad 视频一次成型](https://x.com/pbteja1998/status/2103176101497651644) — @pbteja1998 · [试玩](https://Squad.so)
+- [Lightspark 宣传短片](https://x.com/davidmarcus/status/2103275618045686217) — @davidmarcus
+- [MV《Context Window》](https://x.com/billyhumblebrag/status/2103208608615772612) — @billyhumblebrag
+- [一次成片 Demo 视频](https://x.com/damonchen/status/2104207711844049157) — @damonchen
+- [p(doom) MV](https://x.com/AndrewM_Webb/status/2104221702418837743) — @AndrewM_Webb
+- [品牌 30 秒 PR 视频](https://x.com/mmmiyama_D/status/2103319199817064764) — @mmmiyama_D
+- [营销视频](https://x.com/matthewmillerai/status/2103532155481833538) — @matthewmillerai
+- [16:9/9:16 产品宣传片](https://x.com/aiwarts/status/2103419586964316483) — @aiwarts
+- [《图像中国建筑史》解读](https://x.com/akokoi1/status/2103650399773475318) — @akokoi1
+- [2800 行代码 30 秒动画](https://x.com/itsolelehmann/status/2103124033365762215) — @itsolelehmann
+- [Manim 导数教学视频](https://x.com/LinearUncle/status/2103128559174971663) — @LinearUncle
+- [BBC 风双语动画](https://x.com/Tz_2022/status/2103468826364948584) — @Tz_2022
+- [18 分钟视频随笔](https://x.com/tobiaschneider/status/2104538351504068848) — @tobiaschneider
+- [招聘视频 + TTS](https://x.com/YoheiN2023/status/2103590367518171295) — @YoheiN2023
+- [任意轴旋转矩阵动画](https://x.com/shi3z/status/2104500154447593733) — @shi3z
+- [Extra High 一次成型](https://x.com/pivi___/status/2103024907965612250) — @pivi___
+- [对话式口型动画](https://x.com/azukichan_ai_/status/2104177150869844243) — @azukichan_ai_
+- [30 秒动效扩展版](https://x.com/himanshutwtxs/status/2103620708601639016) — @himanshutwtxs
+- [个人化宣传片](https://x.com/tetumemo/status/2103407771102421285) — @tetumemo
+- [蘑菇咖啡动画广告](https://x.com/ladprofit/status/2103148835270971419) — @ladprofit
+- [设计师风时尚视频](https://x.com/konmari_tweet/status/2103639233693159742) — @konmari_tweet
+- [像素画岩石爆破动画](https://x.com/MindGate_dev/status/2103712991409774609) — @MindGate_dev · [试玩](https://store.steampowered.com/app/4913350/)
+- [动态文字 MV](https://x.com/itnavi2022/status/2103416250743574988) — @itnavi2022
+- [医生 AI 演示视频](https://x.com/DoganEth/status/2103443290464960970) — @DoganEth
+- [有限动画风动画](https://x.com/yachimat_manga/status/2104510719324565843) — @yachimat_manga
+- [惊艳提示词作品](https://x.com/shikamarurobo/status/2103824752058216485) — @shikamarurobo
+- [《比特币信仰》短片](https://x.com/oxpsats/status/2102927498858369282) — @oxpsats
+- [Obsidian 模板动效](https://x.com/eryidebiji/status/2103596524018221133) — @eryidebiji
+- [东方文明介绍片](https://x.com/yanhua1010/status/2103712543168680363) — @yanhua1010
+- [一句话动画](https://x.com/AndyL5cc/status/2104392800892764552) — @AndyL5cc
+- [客户发布片](https://x.com/creatoroly/status/2104476554223038555) — @creatoroly
+- [Blackwell GPU 3D 动画](https://x.com/mdaman010/status/2103788160031592572) — @mdaman010
+- [Techno 混音 MV](https://x.com/qiqing/status/2104241160487338005) — @qiqing
+- [住房政策讲解视频](https://x.com/JorgeGalindo/status/2104272656149463069) — @JorgeGalindo
+- [旅行者 1 号 MV](https://x.com/thoughtcrime___/status/2104231930120249410) — @thoughtcrime___
+- [Instagram 短视频全自动剪辑](https://x.com/mehulmpt/status/2103639263271367140) — @mehulmpt
+- [公司 CM 一句话生成](https://x.com/showheyohtaki/status/2104095944686051492) — @showheyohtaki
+- [YouTube 视频一提示](https://x.com/SimonHoiberg/status/2103916672080097521) — @SimonHoiberg
+- [过夜复刻参考视频](https://x.com/ailker/status/2103843841442730275) — @ailker
+- [Slack 头像特效](https://x.com/magnific/status/2104224662041600374) — @magnific
+- [全代码商业视频](https://x.com/everestchris6/status/2104374320575427014) — @everestchris6
+- [15 分钟视频](https://x.com/andavip/status/2104374352590569621) — @andavip
+- [制作过程讲解视频](https://x.com/konmari_tweet/status/2103846791976513981) — @konmari_tweet
+- [15 秒动效简历](https://x.com/jasonzhou1993/status/2103663364958515541) — @jasonzhou1993
+- [周更 PR 视频](https://x.com/hashimoto_no14/status/2104366768240332827) — @hashimoto_no14
+- [《物理之美》](https://x.com/akokoi1/status/2104200939095904322) — @akokoi1
+- [文生图辅助创作动画](https://x.com/pradeepXkapoor/status/2103138340598149388) — @pradeepXkapoor
+- [Ultracode 用法动画](https://x.com/daniel_mac8/status/2103666105461924131) — @daniel_mac8
+- [SaaS 动画视频](https://x.com/Dusyantkmr/status/2104260125716529332) — @Dusyantkmr
+- [App 短片一次成型](https://x.com/jackfriks/status/2103132260589338762) — @jackfriks
+- [纯数学音画](https://x.com/kiyoshi_shin/status/2103380928659886113) — @kiyoshi_shin
+- [楼盘宣传片（手机完成）](https://x.com/kiarohidawa/status/2103661278300610623) — @kiarohidawa
+- [论文讲解视频](https://x.com/ritwika_k/status/2103269808276176900) — @ritwika_k
+- [视频剪辑 15 分钟](https://x.com/leonabboud/status/2104366329667170538) — @leonabboud
+- [ChatCut 复刻参考视频](https://x.com/chatcutapp/status/2102639480985604419) — @chatcutapp · [试玩](https://www.chatcut.io)
+- [手绘水彩短片](https://x.com/mablesjoseph/status/2103465246014746943) — @mablesjoseph
+- [App 宣传视频](https://x.com/akokoi1/status/2103299308460429602) — @akokoi1
+- [木造教室猫咪短片](https://x.com/pan_soramame_da/status/2102889747408474238) — @pan_soramame_da
+- [哥伦比亚之旅视频](https://x.com/alarcon7a/status/2103228872577765420) — @alarcon7a
+- [Zed 编辑器宣传片](https://x.com/op7418/status/2103300490184564849) — @op7418
+- [Opus 5.5 介绍短片](https://x.com/nicekate8888/status/2102575622912631261) — @nicekate8888
+- [日本史快速讲解](https://x.com/itnavi2022/status/2103344473891844098) — @itnavi2022
+- [随手指令生成视频](https://x.com/Suzacque/status/2102677738066956688) — @Suzacque
+- [童年奇妙感动画短片](https://x.com/developedbyed/status/2102678737959485884) — @developedbyed
+- [《Faint》歌词视频](https://x.com/iyedoost/status/2104272184067686546) — @iyedoost
+- [原稿转动态视频](https://x.com/kumiko_shiraki/status/2103771566982959414) — @kumiko_shiraki
+- [一句话全代码视频](https://x.com/AndyL5cc/status/2104060535415476361) — @AndyL5cc
+- [Opus 5.5 PR 视频](https://x.com/hituji_1234/status/2102634536660316557) — @hituji_1234
+- [《崂山道士》3D 影片](https://x.com/wshuyi/status/2103308292613345504) — @wshuyi
+- [女仆战斗动作短片](https://x.com/tebasaki3D/status/2104134090593358088) — @tebasaki3D
+- [动感般若心经](https://x.com/nishio/status/2103494810720198914) — @nishio
+- [GitHub 版本管理讲解动画](https://x.com/sundyme/status/2102751132502446549) — @sundyme
+- [个人基准讲解动画](https://x.com/danshipper/status/2103678798827020298) — @danshipper
+- [像素点阵动画](https://x.com/iritec_jp/status/2102870197598367809) — @iritec_jp
+- [Designship 30 秒 CM](https://x.com/hajipion/status/2103766842024362220) — @hajipion
+- [细胞 3D 教学视频](https://x.com/akokoi1/status/2104105016235860050) — @akokoi1
+- [Opus 5.5 自我介绍动画](https://x.com/nemumusitocha/status/2102528528613019932) — @nemumusitocha
+- [创意编程动效大片](https://x.com/leo_xiaolei/status/2102724347446305104) — @leo_xiaolei
+- [30 秒动效（High）](https://x.com/HO_BA/status/2103845264649761062) — @HO_BA · [试玩](https://mdfor.dev)
+- [getstream 发布片代码重制](https://x.com/JurgenPloeger/status/2104131805175844923) — @JurgenPloeger
+- [Roblox 游戏预告片](https://x.com/NiloTechInc/status/2102741813719138661) — @NiloTechInc · [试玩](https://nilo.io/)
+- [中秋拼贴动画](https://x.com/NFT_Chen/status/2103380404791333144) — @NFT_Chen
+- [《小蝌蚪找妈妈》水墨动画](https://x.com/akokoi1/status/2102699703309898026) — @akokoi1
+- [Nebius 预告动效](https://x.com/demian_ai/status/2103502674758951193) — @demian_ai
+- [主页改版超剪](https://x.com/felixrieseberg/status/2104561764826595365) — @felixrieseberg · [试玩](https://felixrieseberg.com)
+- [ElevenLabs 广告](https://x.com/pivi___/status/2103820692500156664) — @pivi___
+- [SuperX 回复汇总视频](https://x.com/robj3d3/status/2103949734520279060) — @robj3d3
+- [官方风解说视频](https://x.com/showheyohtaki/status/2103552919249563691) — @showheyohtaki
+- [《星际穿越真物理》](https://x.com/AndyL5cc/status/2104519528873103773) — @AndyL5cc
+- [ChatGPT 原理教程](https://x.com/Michaelzsguo/status/2103433947040415996) — @Michaelzsguo
+- [App 宣传动画](https://x.com/yz_chow/status/2103747696620093644) — @yz_chow
+- [Muse 发布视频（苹果风）](https://x.com/chetaslua/status/2104221224150897007) — @chetaslua
+- [土耳其语动效](https://x.com/vibeeval/status/2104248941382390159) — @vibeeval
+- [Whisper Free 预告片](https://x.com/ChrisGPT/status/2104325145922035976) — @ChrisGPT
+- [AI 垃圾机器人短片](https://x.com/itsolelehmann/status/2102795082499842370) — @itsolelehmann
+- [JIZURA 歌词 MV](https://x.com/Toshi_nyaruo_AI/status/2104489284992721194) — @Toshi_nyaruo_AI
+- [产品故事视频（Raven）](https://x.com/hylarucoder/status/2103032879496540640) — @hylarucoder
+- [Tesseract 网站视频](https://x.com/nett0eth/status/2103113461966459081) — @nett0eth
+- [高管 Galgame 风 PV](https://x.com/hello_sugimoto/status/2103473326303719530) — @hello_sugimoto
+- [365 块砖音乐动画](https://x.com/jbawsa/status/2104194353162011088) — @jbawsa
+- [产品演示动效](https://x.com/sudo_kiran/status/2104194783178785203) — @sudo_kiran
+- [平成怀旧走马灯动画](https://x.com/__su888/status/2104172104015048751) — @__su888
+- [动效设计大片](https://x.com/vikktorrrre/status/2103525020530348430) — @vikktorrrre
+- [源码一提示视频](https://x.com/tuttihq/status/2104353064430022775) — @tuttihq
+- [单提示作品](https://x.com/thayto_dev/status/2104200296654123088) — @thayto_dev
+- [多工具一次成片](https://x.com/Charles_SEO/status/2103703459782660599) — @Charles_SEO
+- [Dub 发布视频](https://x.com/steventey/status/2103843311807349148) — @steventey
+- [文章转艺术视频](https://x.com/0xSero/status/2104325100388679801) — @0xSero
+- [创业公司宣传片](https://x.com/AIandDesign/status/2104285967251378494) — @AIandDesign
+- [动画制作体验](https://x.com/noppezeirishi/status/2104452562032423259) — @noppezeirishi
+- [YouTube 视频剪辑](https://x.com/MakeAI_CEO/status/2103086491157336249) — @MakeAI_CEO · [试玩](https://youtu.be/tjW7d6YL3J8?si=UciphT8AYymCTUdv)
+- [《Hush》预告片](https://x.com/VoidStateKate/status/2104041451084517742) — @VoidStateKate
+- [代码直出复刻视频](https://x.com/Alex_ybuild/status/2102957428778414204) — @Alex_ybuild
+- [Midjourney 情绪板 MV](https://x.com/FinansowyUmysl/status/2104295211513860153) — @FinansowyUmysl
+- [网站 15 秒动效](https://x.com/melvynx/status/2103714680577638493) — @melvynx · [试玩](https://Lumail.io)
+- [品牌视频 + Suno](https://x.com/kloss_xyz/status/2104282137151340555) — @kloss_xyz
+- [交通史 SVG 动画](https://x.com/HarshithLucky3/status/2102732988262068440) — @HarshithLucky3
+- [派对歌曲 MV](https://x.com/FussyPastor/status/2104368260858921235) — @FussyPastor
+- [推广视频 20 分钟](https://x.com/csaba_kissi/status/2104261754624893300) — @csaba_kissi · [试玩](https://kinetics.colorion.co)
+- [苏轼一生 MV](https://x.com/threeaus/status/2103336149351838165) — @threeaus
+- [导演作品集 Demo Reel](https://x.com/JesusPlazaX/status/2104343663463543073) — @JesusPlazaX
+- [硅谷风发布视频](https://x.com/fiapp_pro/status/2104129999662174276) — @fiapp_pro
+- [短片《够》](https://x.com/nicekate8888/status/2104507422324986164) — @nicekate8888
+- [AI 工具画廊视频](https://x.com/AI_RESKILL/status/2102585629762818277) — @AI_RESKILL
+- [LINE 贴纸套件 PR](https://x.com/OoChihiroOO/status/2103821686164615243) — @OoChihiroOO
+- [一次成型动画](https://x.com/spicey_lemonade/status/2103285921051545914) — @spicey_lemonade
+- [18 分钟知识视频](https://x.com/genie0309/status/2104457443082379367) — @genie0309
+- [MV 多工具协作](https://x.com/AshizawaKamome/status/2103292490011075022) — @AshizawaKamome
+- [Mem0 动效视频](https://x.com/himanshutwtxs/status/2103503774203752450) — @himanshutwtxs
+- [讲解视频制作原理](https://x.com/Rames_Jusso/status/2104259871155917226) — @Rames_Jusso
+- [8.5 分钟阿拉伯语动画](https://x.com/sbalhatlani/status/2103475507471806929) — @sbalhatlani
+- [爽快动画视频技巧](https://x.com/videoai_otaku/status/2104078581030850982) — @videoai_otaku
+- [三蹦子广告](https://x.com/nicekate8888/status/2104446232790024315) — @nicekate8888
+- [30 秒动效（中文）](https://x.com/penny777/status/2104473700800069805) — @penny777
+- [动画术语手册](https://x.com/oxpsats/status/2103000820384141318) — @oxpsats
+- [半年活动 15 秒回顾](https://x.com/menmarsan/status/2103728429577416834) — @menmarsan
+- [《鹈鹕骑自行车》剧场版](https://x.com/AxtonLiu/status/2103119648271290566) — @AxtonLiu
+- [漫才视频流程](https://x.com/tkz_aiart/status/2103408393470066754) — @tkz_aiart
+- [BaoCut 产品介绍片](https://x.com/dotey/status/2104111348388941915) — @dotey · [试玩](http://baocut.app)
+- [论文讲解视频](https://x.com/_sophia_tang_/status/2103077051574141116) — @_sophia_tang_ · [试玩](https://sophtang.github.io/discrete-beckmann-transport/)
+- [Cloudroom 宣传片](https://x.com/cloudroom_dev/status/2103708678658695678) — @cloudroom_dev
+- [glaido 发布视频](https://x.com/makwanatejas170/status/2103784599788892204) — @makwanatejas170
+- [长任务分步生成作品](https://x.com/Livid/status/2102872602452890022) — @Livid
+- [插画书作品集短片](https://x.com/dwhitedesign/status/2103242773386215652) — @dwhitedesign · [试玩](https://www.danielwhite.uk/)
+- [LIVIA 介绍视频](https://x.com/ahramkim1128/status/2103498476893929484) — @ahramkim1128 · [试玩](https://flyark.github.io/LIVIA/universal.html)
+- [火柴人 vs 时间](https://x.com/koldo2k/status/2103951588729684360) — @koldo2k
+- [海贼姬殺陣测试](https://x.com/AwajiAqua/status/2104040503507628178) — @AwajiAqua
+- [《我们为何做梦》](https://x.com/charliejhills/status/2104463606914199695) — @charliejhills · [试玩](https://charliehills.substack.com/p/claude-code-motion-graphics)
+- [新曲 28 秒 MV](https://x.com/aratamadao/status/2103706285204255186) — @aratamadao
+- [自制剪辑工具 CM](https://x.com/cryptoninjanime/status/2102660322222084604) — @cryptoninjanime
+- [Roguelike 游戏 PV 剪辑](https://x.com/yugen_matuni/status/2103621917785862229) — @yugen_matuni
+- [美剧介绍视频](https://x.com/_nogu66/status/2103751299808497959) — @_nogu66
+- [Minecraft 风动画](https://x.com/AndrewOnXYZ/status/2102127683735810495) — @AndrewOnXYZ
+- [Opus 5.5 作品（附提示词）](https://x.com/Shuhei_Ohno/status/2103764148433899961) — @Shuhei_Ohno
+- [论文挑战动画](https://x.com/M_Adrian2/status/2103904736160120935) — @M_Adrian2
+- [全数学 App 广告](https://x.com/MelihKarakelle/status/2104170884399280370) — @MelihKarakelle
+- [复刻发布视频（单 HTML）](https://x.com/vikktorrrre/status/2103104303808348305) — @vikktorrrre
+- [MV《Deep Dish》](https://x.com/ParanoidAmerica/status/2103570879619686717) — @ParanoidAmerica
+- [CS2 Demo 查看器动效](https://x.com/modestasraz/status/2103907448742424998) — @modestasraz
+- [公司宣传片](https://x.com/mikhwams/status/2104013046683439562) — @mikhwams
+- [Anidoodle 发布片](https://x.com/alexgreensh/status/2104326659310538842) — @alexgreensh
+- [一次成型发布视频](https://x.com/ephraimduncan/status/2104455061636083919) — @ephraimduncan
+- [猛禽 3 发动机讲解](https://x.com/brivael/status/2104313405448364141) — @brivael
+- [YouTube 视频](https://x.com/hiro_auto_yt/status/2104490044782477617) — @hiro_auto_yt
+- [动漫预告片](https://x.com/ishuagra02/status/2103247844542922825) — @ishuagra02
+- [CapCut 主题卡点动画](https://x.com/Gorden_Sun/status/2103509008049144287) — @Gorden_Sun
+- [Athana 流程视频](https://x.com/alexwtlf/status/2103713416367981005) — @alexwtlf
+- [豆包 15 秒动效](https://x.com/ChenshuoAI/status/2103749915172274583) — @ChenshuoAI
+- [狭义相对论科普视频](https://x.com/wshuyi/status/2103040844270026944) — @wshuyi · [试玩](https://www.modelscope.cn/studios/wshuyi/sr-opus-motion-20260924?mode=full)
+- [Jev 工程 Showreel](https://x.com/polydao/status/2103783134206566862) — @polydao
+- [15 秒动效（中文提示）](https://x.com/ChatGptAstra/status/2103834787647807540) — @ChatGptAstra
+- [不带 AI 味的视频](https://x.com/fmontes/status/2103609444471025744) — @fmontes
+- [全自制音画作品](https://x.com/notargs/status/2103790246102188069) — @notargs
+- [TTS + Opus 短片](https://x.com/nicekate8888/status/2104207337699586113) — @nicekate8888
+- [家庭 Vlog 剪辑](https://x.com/melodyskim/status/2104228818835685751) — @melodyskim
+- [扁平插画动态图形](https://x.com/onofumi_AI/status/2102696204249526348) — @onofumi_AI
+- [Zcash 历史视频](https://x.com/0xfalcoo/status/2104312600024719516) — @0xfalcoo
+- [NVIDIA 历史视频](https://x.com/BoringBiz_/status/2104346791218962893) — @BoringBiz_
+- [HyperFrames 首跑发布片](https://x.com/neil_xbt/status/2104394915354751298) — @neil_xbt
+- [“额度”手绘短片](https://x.com/NFT_Chen/status/2102725264530903381) — @NFT_Chen
+- [《中途岛海战》3D 讲解片](https://x.com/wshuyi/status/2103644455916175505) — @wshuyi
+- [多机位 AI 化身剪辑](https://x.com/nakazakifam/status/2104231262600700140) — @nakazakifam
+- [产品解释动画](https://x.com/0xnfrith/status/2103358957050068999) — @0xnfrith
+- [Gumroad 视频](https://x.com/berlified/status/2104201156889374808) — @berlified
+- [“瘫坐长椅原子弹”动画](https://x.com/esrhengwu/status/2104448788790477239) — @esrhengwu
+- [MV《束縛リフレイン》](https://x.com/owata_aiart/status/2103363872212258860) — @owata_aiart
+- [40 分钟发布视频](https://x.com/iuditg/status/2103920117025554453) — @iuditg
+- [霹雳舞嘲讽动画](https://x.com/taiyo_ai_gakuse/status/2102566868028686799) — @taiyo_ai_gakuse
+- [8 分钟自我介绍片](https://x.com/yuyudora622/status/2103742104761676206) — @yuyudora622
+- [一提示动效](https://x.com/buildalpha/status/2103895527628865902) — @buildalpha
+- [科学部短剧剧本辅助](https://x.com/sankakuten91256/status/2102952478627266768) — @sankakuten91256
+- [纯文字品牌动效](https://x.com/aiehon_aya/status/2103967858455933221) — @aiehon_aya
+- [视频作品](https://x.com/dukedotsol/status/2104526469150224613) — @dukedotsol
+- [长文转视频](https://x.com/ai_xiaomu/status/2103841202055548972) — @ai_xiaomu
+- [禁用工具的动画](https://x.com/FantasistaAI/status/2103876607765283321) — @FantasistaAI
+- [星际穿越《STAY》](https://x.com/Fei2411/status/2102950596764688654) — @Fei2411
+- [歌词 MV《Move or Drown》](https://x.com/pinkshihtzu/status/2103876788694994966) — @pinkshihtzu
+- [苹果 50 年纪录片](https://x.com/yanhua1010/status/2104105318166999311) — @yanhua1010
+- [色彩理论动画](https://x.com/koldo2k/status/2104114329322704965) — @koldo2k
+- [动画视频生成](https://x.com/bubekichi/status/2102924637730677035) — @bubekichi
+- [Space 自动剪辑与切片](https://x.com/taichinakaj/status/2104400119496073521) — @taichinakaj · [试玩](https://youtu.be/3bATy2ENpQ8?si=s3Byr0S473QACTtk)
+- [仓库生成宣传片](https://x.com/vista8/status/2104576193785950510) — @vista8
+- [阿波罗 11 号 30 秒解说](https://x.com/_creatorzz_/status/2103040495366857030) — @_creatorzz_
+- [水彩风 MV](https://x.com/johnknopf/status/2103170666187117006) — @johnknopf
+- [宠物视频混剪](https://x.com/bubekichi/status/2103461383279092064) — @bubekichi
+- [截图转 15 秒动效](https://x.com/0xCodila/status/2104010935690019237) — @0xCodila
+- [2 分钟动画 + 钢琴曲](https://x.com/0xCodez/status/2104257855142474136) — @0xCodez
+- [天空鲸 JS 动画](https://x.com/deepwhitman/status/2102523676004692062) — @deepwhitman
+- [演示视频](https://x.com/MystiqueMide/status/2103447844694753450) — @MystiqueMide
+- [品牌重塑故事片](https://x.com/nikithdsouza97/status/2104210787900297723) — @nikithdsouza97 · [试玩](https://www.accoladehq.com/)
+- [网站宣传片](https://x.com/HBCoop_/status/2104240168416976966) — @HBCoop_
+- [AITDK 插件宣传片](https://x.com/blankwebdev/status/2104462550729679354) — @blankwebdev
+- [一句话 Demo 视频](https://x.com/kenn_ronin/status/2104487655757029501) — @kenn_ronin
+- [VR 眼镜短视频](https://x.com/3DVR3/status/2103490004446249083) — @3DVR3
+- [服务 PR 视频复刻](https://x.com/sakai_1910/status/2103690322920509664) — @sakai_1910
+- [纯 JS 动画视频](https://x.com/hanifproduktif/status/2102495020872044645) — @hanifproduktif
+- [一次成型作品（附提示词）](https://x.com/1Aakib/status/2102676579981942895) — @1Aakib
+- [小白一次提示作品](https://x.com/lemcosmos/status/2103627106240602357) — @lemcosmos
+- [NHK 会长问题解说](https://x.com/Darkside_of_NHK/status/2104244727398932753) — @Darkside_of_NHK
+- [歌曲 MV 一次生成](https://x.com/ExistentialEnso/status/2102599211212554616) — @ExistentialEnso
+- [自我介绍动效](https://x.com/1littlecoder/status/2103587706999914649) — @1littlecoder
+- [客户宣传片](https://x.com/dcbruck/status/2103607894285394277) — @dcbruck
+- [App 宣传终稿](https://x.com/weixiong0/status/2103869518137483744) — @weixiong0
+- [3D 数据 + Opus PV](https://x.com/yoshifujidesign/status/2103987596301119645) — @yoshifujidesign
+- [DTM + 8bit RPG 动效](https://x.com/gigabit_million/status/2104048491295318358) — @gigabit_million
+- [编程史 1 分钟](https://x.com/1littlecoder/status/2104429637929697639) — @1littlecoder
+- [《小猪妖与神笔马良》短片](https://x.com/nicekate8888/status/2102576236883300433) — @nicekate8888
+- [Monad 12 秒视频](https://x.com/HeadphoneSolsal/status/2102591681598206198) — @HeadphoneSolsal
+- [AI CMO 产品宣传片](https://x.com/tinyray1314/status/2103006243120173217) — @tinyray1314 · [试玩](https://tomako.ai)
+- [Flux 营销视频](https://x.com/renancaixeiro/status/2103228283215114748) — @renancaixeiro
+- [文章核心可视化视频](https://x.com/Lonely__MH/status/2103637675609870374) — @Lonely__MH
+- [《WorkBuddy 蓝皮书》教程视频](https://x.com/canghe/status/2104194036383060309) — @canghe
+- [Mac 发布片](https://x.com/charliejhills/status/2104225890800705789) — @charliejhills · [试玩](https://charliehills.substack.com/p/claude-code-motion-graphics)
+- [SaaS 发布视频](https://x.com/paulogrego_/status/2104341844758856086) — @paulogrego_
+- [音色合成音乐视频](https://x.com/nemumusitocha/status/2102567258111553654) — @nemumusitocha
+- [社群介绍视频](https://x.com/Office24Ishiki/status/2103681171372777604) — @Office24Ishiki · [试玩](https://crazyguild.com/)
+- [CPU 历史视频](https://x.com/DevPlus31/status/2104297336126018028) — @DevPlus31
+- [HyperFrames 预告优化](https://x.com/jake11moran/status/2103237884564414633) — @jake11moran
+- [新 App 15 秒动效](https://x.com/Jake_Joseph/status/2103892899788472418) — @Jake_Joseph
+- [《什么是 Git》](https://x.com/Yunn260414/status/2104044910769016888) — @Yunn260414
+- [开源项目宣传片](https://x.com/canghe/status/2104225521869705468) — @canghe
+- [单详细提示作品](https://x.com/chiragbarjatya/status/2104414915134095771) — @chiragbarjatya
+- [手绘风解说动画](https://x.com/so_ainsight/status/2103117547776163845) — @so_ainsight
+- [大社造神社视频](https://x.com/kenchiku__girl/status/2103479968890273982) — @kenchiku__girl
+- [横转竖视频](https://x.com/AwajiAqua/status/2104514802039329076) — @AwajiAqua
+- [短视频编辑](https://x.com/piranoman/status/2104544253968093684) — @piranoman
+- [歌词 MV](https://x.com/anonenonenonene/status/2104585414699106385) — @anonenonenonene
+- [1 万粒子动效](https://x.com/aiehon_aya/status/2103605464282149285) — @aiehon_aya
+- [Opus 做 MV](https://x.com/Sauers_/status/2104365634578751884) — @Sauers_
+- [月报开场动画](https://x.com/koharu_ai_diary/status/2103794245186506804) — @koharu_ai_diary
+- [4 行提示视频](https://x.com/itskostia/status/2103942783371247634) — @itskostia
+- [应用宣传视频](https://x.com/unvalley_/status/2102691772715728942) — @unvalley_
+- [用花讲神经网络](https://x.com/LufzzLiz/status/2103470566019911961) — @LufzzLiz
+- [咖喱熊猫站介绍片](https://x.com/Ameri_Design_/status/2103741212834639882) — @Ameri_Design_
+- [角色介绍视频](https://x.com/yuana3/status/2104117540603715641) — @yuana3
+- [品牌功能发布视频](https://x.com/ryan_morr/status/2104249941136666741) — @ryan_morr
+- [Pageform 动效](https://x.com/kseniam0s/status/2104299981964275940) — @kseniam0s
+- [播客宣传视频](https://x.com/op7418/status/2103488476591399234) — @op7418
+- [法语一次成片](https://x.com/MustaphaFenzar/status/2103708363074973906) — @MustaphaFenzar
+- [多风格 Showreel 合集](https://x.com/taya_mama_AI/status/2103765255235190858) — @taya_mama_AI
+- [《Time》歌曲动画](https://x.com/Hesamation/status/2104200879637397978) — @Hesamation
+- [动效视频](https://x.com/randyloop/status/2104385385229164603) — @randyloop
+- [DolphinBench 视频](https://x.com/himanshutwtxs/status/2103739425058598941) — @himanshutwtxs · [试玩](https://dolphinbench.ai)
+- [Framehouse 循环动画](https://x.com/Vladic_ETH/status/2103860153929937050) — @Vladic_ETH
+- [宝可梦城都秋 20 秒](https://x.com/francedot/status/2103909301605761276) — @francedot
+- [Clonk 功能发布视频](https://x.com/0xPaulius/status/2104222408655954025) — @0xPaulius
+- [以太坊视频](https://x.com/altagers/status/2104262902882447732) — @altagers
+- [桃太郎纸芝居视频](https://x.com/seisei_ai_1st/status/2104272145807491539) — @seisei_ai_1st
+- [MV《对齐失败》](https://x.com/wquguru/status/2103121553940685156) — @wquguru
+- [纯代码视频](https://x.com/vyshnavkoka/status/2103265501996843071) — @vyshnavkoka
+- [纽约旅游宣传片](https://x.com/LinearUncle/status/2103705625075331442) — @LinearUncle
+- [High 档一次成片](https://x.com/hakmgpt/status/2104358132378124633) — @hakmgpt
+- [Codex 大战 Claude 动画](https://x.com/NFT_Chen/status/2103116594520199217) — @NFT_Chen
+- [“Introducing Opus 5.5”视频](https://x.com/marcthecreatorr/status/2103133462798483752) — @marcthecreatorr
+- [动效设计 Showreel](https://x.com/RaphaelAubryy/status/2103416909857190360) — @RaphaelAubryy
+- [65 秒 FX Showreel](https://x.com/hAru_mAki_ch/status/2103738032847552662) — @hAru_mAki_ch
+- [VTuber MV](https://x.com/miyumiyuna5/status/2103817763991290170) — @miyumiyuna5
+- [营销视频](https://x.com/ayami_marketing/status/2104561363914006971) — @ayami_marketing
+- [量子 QDay 讲解片](https://x.com/bradmillscan/status/2104198519267467739) — @bradmillscan · [试玩](http://quantum.lol)
+- [YouTube 字幕](https://x.com/i_love_profit/status/2104565315686515085) — @i_love_profit · [试玩](https://www.youtube.com/watch?v=KJ9KZ1aaB4c)
+- [视频重构演示](https://x.com/koldo2k/status/2103248443716337675) — @koldo2k
+- [曾侯乙编钟科普](https://x.com/AndyL5cc/status/2104560246299783172) — @AndyL5cc
+- [达里奥 vs 奥特曼 3D 动画](https://x.com/MinLiBuilds/status/2102756822990180387) — @MinLiBuilds · [试玩](https://github.com/limin112/min-skill)
+- [全自动剪辑 YouTube](https://x.com/shupeiman/status/2104386268948037957) — @shupeiman
+- [Kling 视频风格化](https://x.com/z933TfmXkaISSVc/status/2104558315720319040) — @z933TfmXkaISSVc
+- [城镇绘制过程片](https://x.com/bubosees/status/2103263547832639673) — @bubosees
+- [样片 + 提示词](https://x.com/ponsuke_otowa/status/2104540598049112126) — @ponsuke_otowa
+- [小橘块眼中的世界](https://x.com/HanZhang415188/status/2102944131714846910) — @HanZhang415188
+- [Frontier 发布短片](https://x.com/sidkasbekar/status/2103260931790917866) — @sidkasbekar
+- [知识视频复刻重配音](https://x.com/threeaus/status/2103860367705452997) — @threeaus
+- [游戏风剪辑](https://x.com/potechiyo_14/status/2104517408060997971) — @potechiyo_14
+- [《竹取物语》幻灯片视频](https://x.com/soraaoi138882/status/2104556546403508355) — @soraaoi138882
+- [回忆动效](https://x.com/monya_for_io/status/2104554735382778328) — @monya_for_io
+- [短片《长衫》](https://x.com/Xanderwow_A/status/2104527035473313902) — @Xanderwow_A
+- [《权游》私生子之战讲解](https://x.com/wshuyi/status/2103261454074077374) — @wshuyi
+- [25 分钟广告新版本](https://x.com/noriyang_crypt/status/2103264159660183660) — @noriyang_crypt · [试玩](https://note.com/noriyang0911/membership)
+- [一提示视频 3 小时](https://x.com/DaveRogenmoser/status/2103249424075899271) — @DaveRogenmoser
+- [DeepSeekHarness 讲解视频](https://x.com/cheery9998/status/2104471281450230024) — @cheery9998
+- [SSH 调试过程动画](https://x.com/Rames_Jusso/status/2103253095958663364) — @Rames_Jusso
+- [iPhone Duo 概念视频](https://x.com/brsabel/status/2103217909749178487) — @brsabel
+- [金字塔游戏预告片](https://x.com/chrisjdimarco/status/2103218858785931451) — @chrisjdimarco
+- [Muse 教程视频](https://x.com/0xlangeai/status/2104404711227150623) — @0xlangeai
+- [忍者杀手二创 PV](https://x.com/kasei_san/status/2104524976732938562) — @kasei_san
+- [卡牌解说短视频](https://x.com/hadera_2/status/2104567720696275111) — @hadera_2
+- [个人 PV](https://x.com/ritsuto_NFT_Vt/status/2104540450338349206) — @ritsuto_NFT_Vt
+- [金鱼动画](https://x.com/NanakatoAi/status/2104547224558719155) — @NanakatoAi
+- [小熊视频](https://x.com/pipipi_dev/status/2104515473098608751) — @pipipi_dev
+- [书籍宣传视频](https://x.com/nyattx/status/2104522775927107815) — @nyattx
+- [诊所宣传视频](https://x.com/ninninkids/status/2104514144989044993) — @ninninkids
+- [图解转动效三式](https://x.com/FalconG_J/status/2104516217679814864) — @FalconG_J
+- [ChatCut + Lemo 视频](https://x.com/jiex13716/status/2104507776370458965) — @jiex13716
+- [火柴人打斗动画](https://x.com/Gorden_Sun/status/2104569773598401021) — @Gorden_Sun
+- [猫咪短动画](https://x.com/nanami_leo4/status/2104516257672483187) — @nanami_leo4
+- [Claude 代码自画像](https://x.com/WEEXAILabs/status/2104518545430458682) — @WEEXAILabs
+- [视频复刻](https://x.com/yrzhe_top/status/2104532110920819127) — @yrzhe_top
+- [《天外有天》纪录片](https://x.com/kylewmi/status/2104533368566386813) — @kylewmi
+- [个人 IP 视频](https://x.com/Jackywxsz/status/2104561948558065772) — @Jackywxsz
+- [MV《ゾンゾン》](https://x.com/o_s_music/status/2104580796522889380) — @o_s_music
+- [宫岛电车视频](https://x.com/okazuki/status/2104584141765550248) — @okazuki
+- [Ember 产品广告片（Opus 直出）](https://x.com/rwdaigle/status/2110908453988237507) — @rwdaigle
+- [AI 漫画中国史②：商朝与甲骨文](https://x.com/freeman1266/status/2110909756835828000) — @freeman1266
+- [憨包找菌：狗狗采菌讲解视频](https://x.com/nicekate8888/status/2110912834762846343) — @nicekate8888
+- [人工智能简史（Remotion / ~3min）](https://x.com/moodomac/status/2110915740345962856) — @moodomac
+- [拖延症火柴人讲解动画](https://x.com/BooxMc/status/2110889295695253824) — @BooxMc
+
+### Web&UI（53）
+
+- [交互式相机对焦实验室](https://x.com/RyanSael/status/2102591147927654847) — @RyanSael · [试玩](https://lens.lab.sael.net)
+- [东京末班车地图](https://x.com/MatoToushi/status/2103643548163928183) — @MatoToushi
+- [电磁场可视化](https://x.com/thebuggeddev/status/2104402407358919124) — @thebuggeddev
+- [可交互动态幻灯片](https://x.com/uchita_success/status/2103786580838420912) — @uchita_success
+- [“更有创意”前端提示词](https://x.com/kr0der/status/2103228032391802916) — @kr0der
+- [全息卡片](https://x.com/MengTo/status/2104565735288938804) — @MengTo · [试玩](http://threeui.com/dark-souls-holo-card)
+- [游戏抽卡动画提示词](https://x.com/op7418/status/2104085484347818226) — @op7418
+- [个人主页重制](https://x.com/felixrieseberg/status/2104304766599971110) — @felixrieseberg · [试玩](https://felixrieseberg.com)
+- [输入单词生成音画](https://x.com/MiaAI_lab/status/2103837519615774895) — @MiaAI_lab · [试玩](https://mia-ai.net/experiments/let-there-be.html)
+- [数据仪表盘一次成型](https://x.com/sparkpxldesign/status/2102808261389058079) — @sparkpxldesign · [试玩](https://kravio-dashboard.vercel.app/)
+- [Renfe 网站重设计](https://x.com/jgarcelan/status/2103131351557763433) — @jgarcelan
+- [JS Canvas 设计 App 图标](https://x.com/dotey/status/2104107699583463686) — @dotey · [试玩](http://BaoCut.app)
+- [交互式案例研究](https://x.com/arjmahesh/status/2103201004850172258) — @arjmahesh
+- [交互式数据中心内部](https://x.com/RyanSael/status/2102740041621762166) — @RyanSael · [试玩](https://datacenter.lab.sael.net)
+- [2 小时网站](https://x.com/ShivaGupta4639/status/2103840021447110673) — @ShivaGupta4639 · [试玩](https://trinetra.shivag.fyi)
+- [游戏 UI 一次成型](https://x.com/MyCodeCoach/status/2102755825911845128) — @MyCodeCoach
+- [AIHOT 网站重写](https://x.com/Khazix0918/status/2104555128691073505) — @Khazix0918
+- [Password vs Passkey 交互讲解](https://x.com/Tz_2022/status/2102838830285898214) — @Tz_2022
+- [游戏结算动画](https://x.com/op7418/status/2103724883301814408) — @op7418
+- [SVG Xbox 手柄](https://x.com/marmaduke091/status/2102453079836622940) — @marmaduke091
+- [重型运输公司滚动站](https://x.com/LexnLin/status/2102131376925397253) — @LexnLin · [试玩](https://axis-haul.vercel.app/)
+- [模型对比网站](https://x.com/chetaslua/status/2102626285868720550) — @chetaslua
+- [分析仪表盘](https://x.com/efferdco/status/2104521931064287728) — @efferdco
+- [戒指展示网站](https://x.com/nayiraesam/status/2104208796167897224) — @nayiraesam
+- [MRR 应用 UI 重设计](https://x.com/jaimintf/status/2102448393893376096) — @jaimintf
+- [伊斯坦布尔古地图交互化](https://x.com/cahidarda/status/2103218970115678497) — @cahidarda · [试玩](https://bosphore-1819.vercel.app)
+- [南海海槽海啸模拟网站](https://x.com/akira_papa_IT/status/2103121980685955247) — @akira_papa_IT · [试玩](https://share.akirafunakoshi.com/tsunami-simulation/)
+- [Anthropic 模型宣传网站](https://x.com/notjazii/status/2102009198490132888) — @notjazii
+- [Opus 动效作品集网站](https://x.com/taziku_co/status/2104059862690992597) — @taziku_co
+- [3D 地图投影仪](https://x.com/techartist_/status/2104264916089864304) — @techartist_
+- [交互元素周期表](https://x.com/MiaAI_lab/status/2104259667694116949) — @MiaAI_lab · [试玩](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/028-periodic-table.html)
+- [“慢下来”主题网站](https://x.com/himanshubuildss/status/2104431476628684840) — @himanshubuildss
+- [PonteMLX 进程可视化](https://x.com/viticci/status/2102484736254030019) — @viticci
+- [像素图标迭代](https://x.com/to6okegao/status/2104523331051688355) — @to6okegao
+- [粒子物理沙盒](https://x.com/cyrilXBT/status/2103532793406149036) — @cyrilXBT
+- [动态火焰图标](https://x.com/samuel_yostt/status/2104275038757368203) — @samuel_yostt
+- [网站 Footer 一次成型](https://x.com/stretchcloud/status/2102440992078991778) — @stretchcloud
+- [可交互 SVG 角色立绘](https://x.com/Kashiko_AIart/status/2102605012048416826) — @Kashiko_AIart
+- [Teams 议事录教程页](https://x.com/taku_ai_case/status/2104346597220118947) — @taku_ai_case
+- [Three.js 折纸教学站](https://x.com/hayashimon1/status/2103331932809638240) — @hayashimon1 · [试玩](https://claude.ai/artifact/YTX6cPj1xnnKviVcdPbzt1)
+- [亚运会数据站](https://x.com/MatoToushi/status/2104037349059662180) — @MatoToushi
+- [SVG 画-看-改循环](https://x.com/kenichiota0711/status/2104516911027704137) — @kenichiota0711
+- [AI 相性诊断](https://x.com/hituji_1234/status/2103088141439787502) — @hituji_1234
+- [UI 一次成型（对比 Grok 4.7）](https://x.com/IndependentEco/status/2102452974689878152) — @IndependentEco
+- [暹罗猫电子宠物](https://x.com/soumyadesign/status/2104456750212800790) — @soumyadesign
+- [《湖心亭看雪》网页动画](https://x.com/zhongwen_ai/status/2104312161400943004) — @zhongwen_ai · [试玩](https://zhongwen.ai/huxinting/)
+- [图片转 Three.js 游戏菜单](https://x.com/majidmanzarpour/status/2102544196808667471) — @majidmanzarpour
+- [满足教忏悔室](https://x.com/Vtuber7144/status/2104556418112335891) — @Vtuber7144
+- [阿波罗 11 任务控制中心](https://x.com/thoughtcrime___/status/2104331511227134239) — @thoughtcrime___ · [试玩](https://missioncontrol.tanukade.com)
+- [孟买地铁 12 号线追踪](https://x.com/SBallaya/status/2104494468552659314) — @SBallaya
+- [桑给巴尔酒店官网](https://x.com/sannosuke/status/2102956231099081183) — @sannosuke · [试玩](https://sannosuke.jp)
+- [可拖拽触感交互](https://x.com/ajinkyabhagwat/status/2103212841495093430) — @ajinkyabhagwat · [试玩](https://labs.ajinkya.design)
+- [20 种动画画风站](https://x.com/ronginooth/status/2104535146603098565) — @ronginooth
+
+### Writing&Analysis（16）
+
+- [Claude Slides 编辑](https://x.com/kenichiota0711/status/2103842276468490645) — @kenichiota0711 · [试玩](https://claude.com/blog/cowork-is-now-claude?open_in_browser=1)
+- [动漫风内容改写](https://x.com/emollick/status/2103272686570918334) — @emollick
+- [福特 T 型车乐高设计](https://x.com/businessbarista/status/2104232297167716457) — @businessbarista
+- [draw.io 现场级图解](https://x.com/akira_papa_IT/status/2102618939343994932) — @akira_papa_IT · [试玩](https://draw.io)
+- [幻灯片自动生成](https://x.com/kenichiota0711/status/2104560518568845461) — @kenichiota0711
+- [原创万智牌卡设计](https://x.com/hecubian_devil/status/2104233692470329701) — @hecubian_devil
+- [物理竞赛压轴题讲解视频](https://x.com/akokoi1/status/2102680453912449223) — @akokoi1
+- [视频提示词调研文档](https://x.com/vista8/status/2104002130231324749) — @vista8
+- [广告完全复刻提示词](https://x.com/ClaudeCode_UT/status/2104064651734741404) — @ClaudeCode_UT
+- [生物数据图表推理](https://x.com/Oliver__Hahn/status/2104521662658163160) — @Oliver__Hahn
+- [56 页攻略书 PDF](https://x.com/grmchn4ai/status/2104572728221331778) — @grmchn4ai
+- [Copilot PPTX 生成](https://x.com/yugen_matuni/status/2103036871475659044) — @yugen_matuni
+- [报纸头版基准](https://x.com/AM09_21/status/2103796402166087909) — @AM09_21
+- [Looped Transformer 图解](https://x.com/y_matsuwitter/status/2104591693714796979) — @y_matsuwitter
+- [制作过程 HTML 报告](https://x.com/tetumemo/status/2103459763292090612) — @tetumemo
+- [AI PR 数据图表](https://x.com/vineerpasam/status/2104149436394086457) — @vineerpasam
+

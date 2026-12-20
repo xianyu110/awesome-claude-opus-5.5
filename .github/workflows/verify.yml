@@ -1,0 +1,39 @@
+name: Daily Verify Opus 5.5 Cases
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 09:00 Beijing time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: verify
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify data integrity and rebuild index
+        run: python3 scripts/verify.py
+
+      - name: Commit and push if index changed
+        run: |
+          git add -A SYNCED_CASES.md data/health.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: daily verify cases ($(date -u +%Y-%m-%d))"
+          git push
