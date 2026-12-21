@@ -1112,6 +1112,7 @@ make a dynamic 15-second motion graphics video that shows what an incredible mot
 | **LINUX DO** | 本清单认可并感谢 [LINUX DO](https://linux.do/) 社区（友链） | [linux.do](https://linux.do/) |
 | MomoAI 包月 | Claude 包月订阅 | [momoai.asia](https://momoai.asia/home?utm_source=github&utm_medium=readme&utm_campaign=opus55) |
 | API 聚合 | Claude / GPT / Gemini 等模型 API 聚合 | [tryallapi.com](https://tryallapi.com/?utm_source=github&utm_medium=readme&utm_campaign=opus55) |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | [remyndai.com](https://remyndai.com) |
 
 
 <a id="source-lists"></a>
