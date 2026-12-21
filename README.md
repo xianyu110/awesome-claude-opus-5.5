@@ -10,6 +10,14 @@
 > 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
 <!-- SEO:NORCANVAS:END -->
 
+<!-- SEO:RELATED:START -->
+## 🔗 相关提示词库（xianyu110 系列）
+
+- 🎬 **视频 / 动效**：[Seedance 2.6](https://github.com/xianyu110/awesome-seedance-2.6-prompts) · [Seedance 2.5](https://github.com/xianyu110/awesome-seedance-2.5-prompts) · [Seedance 2.0](https://github.com/xianyu110/awesome-seedance-2.0-prompts) · [Muse Video 2](https://github.com/xianyu110/awesome-muse-video-2-prompts) · [MiniMax H3](https://github.com/xianyu110/awesome-minimax-h3-prompts) · [Claude Opus 5.5](https://github.com/xianyu110/awesome-claude-opus-5.5) · [Fable 5.5](https://github.com/xianyu110/awesome-fable-5.5)
+- 🖼️ **图像生成**：[GPT Image 2.6](https://github.com/xianyu110/awesome-gpt-images-2.6) · [GPT Image 2.5](https://github.com/xianyu110/awesome-gpt-image2.5) · [Nano Banana Pro](https://github.com/xianyu110/awesome-nanobananapro-prompts) · [Nano Banana 3](https://github.com/xianyu110/awesome-nano-banana-3-prompts)
+- 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
+<!-- SEO:RELATED:END -->
+
 **491 个最值得看的 Claude Opus 5.5 作品**：游戏、3D 场景、动效视频、讲解动画、交互可视化……每个都附原帖、作者、点赞数，能找到的提示词也一并收录。  
 *The 491 best Claude Opus 5.5 video & visual demos — hand-picked from 1,019 real posts on X, with creators, likes and prompts.*
 
