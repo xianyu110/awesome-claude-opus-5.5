@@ -10,6 +10,10 @@
 > 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
 <!-- SEO:NORCANVAS:END -->
 
+<!-- SEO:TRYALLAPI:START -->
+> 🔑 **需要调用 Claude Opus 5.6 / GPT-6.3 Astra / Gemini 等模型？** 用 [TryAllAPI](https://tryallapi.com/?utm_source=github&utm_medium=readme&utm_campaign=opus55) 一个 Key 搞定（OpenAI 兼容，`https://tryallapi.com/v1`）· [278 个模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)
+<!-- SEO:TRYALLAPI:END -->
+
 <!-- SEO:RELATED:START -->
 ## 🔗 相关提示词库（xianyu110 系列）
 
